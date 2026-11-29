@@ -48,7 +48,7 @@ Click a search engine or AI chat in the **Referrals** list, like Google, Bing or
 
 We only collect the names of these URL parameters, not their values, and only with [version 12 of our script](/script/v12) or `latest.js`. That's why the split starts on October 29, 2026. Visits we can't tell apart count as organic, for example from before that date or collected with the [light script](/light).
 
-ChatGPT often opens links without a referrer. We count a visit without a referrer as a ChatGPT visit when its URL has `oppref`, `utm_source=chatgpt.com` or `utm_source=chatgpt`, and we count visits from the ChatGPT app for Android as ChatGPT visits too. Visits from before we started doing this stay under _(direct)_.
+ChatGPT often opens links without a referrer. We count a visit without a referrer as a ChatGPT visit when its URL has `oppref`, `utm_source=chatgpt.com` or `utm_source=chatgpt`, and we count visits from the ChatGPT app for Android as ChatGPT visits too. Visits from before we started doing this stay where they were: under _(direct)_, or under `android-app` when they came from the Android app.
 
 ## Filters in the API and AI apps
 
