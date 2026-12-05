@@ -3,9 +3,9 @@ title: SRI version
 category: install-script
 skip_pjax: true
 permalink: /sri
-sriVersion: 12
-sriHash: sha256-iSFbgQEAJgoeLh+lTWPVLouX2RiBERlq4qAOgM8aK+g= sha384-VVOeJV8okLf6owAyITVK14p3AX78fPOStksa5tYEruAngS4yv5EYM26KP9bvcZ/L sha512-DrEJKCUTeTeOenmoMwQa6d3KSiKXCFdZjjbsJhzh4vYFXPxjoU8dfd8oISmIDqrkkRYeCriuEC5TEah3aONxsg==
-last_modified_at: 2026-10-29
+sriVersion: 13
+sriHash: sha256-ErropdXHkNxvuusVfFdxN2YfChtzGMvPFYpfqz18TLE= sha384-j/nrXV9DEBC1kQSqP/z0OW/76+mynqPXrXnc79Xz7Del4t2zB71NFe11eFkA0mbN sha512-h0+xaRtVwpzKeKtd/hCt6CFvtkgeUfFxZwuulpwlBj+5T7SOWfhtI7lfVaEWPszf8/X2O9y5CYDPeUe+FEtIhw==
+last_modified_at: 2026-12-05
 ---
 
 If you want to use SRI you can do this by using specific scripts. The default scripts are changing to reflect new features or code optimizations. You want to use SRI if you consider it a risk when our scripts change. You can also host our SRI script on your own server or CDN.
