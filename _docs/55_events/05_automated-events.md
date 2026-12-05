@@ -4,7 +4,7 @@ category: events
 permalink: /automated-events
 redirect_from:
   - /capture-outbound-links
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-05
 ---
 
 [Normal events](/events) need to be added into your code. To make it easier we created a separate automated events script. This script has to be installed once, and it will track outbound links, email addresses clicks, phone number clicks, and amount of downloads for common files (pdf, csv, docx, xlsx, zip, doc, xls). Events will appear on [your events page](https://simpleanalytics.com/select-website/events).
@@ -53,7 +53,7 @@ Or if you want to change some settings (these are the defaults):
   src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
 ```
 
-It takes care of sending it as an event to Simple Analytics. Events can only be letters, numbers, and underscores. We convert the event names directly in this script. From script version 12, the script never delays or cancels a click. Links with a [`data-simple-event`](/events/inline) attribute are tracked as inline events instead.
+It takes care of sending it as an event to Simple Analytics. Events can only be letters, numbers, and underscores. We convert the event names directly in this script. From script version 12, the script never delays or cancels a click. From [version 13](/script/v13), it also collects clicks on links added after the page loaded, like in single-page apps. Links with a [`data-simple-event`](/events/inline) attribute are tracked as inline events instead.
 
 If you changed the event function with [`data-namespace`](/events#the-variable-sa_event-is-already-used), add `data-sa-global` with the name of that function to the automated events script. For example, with `data-namespace="ba"`:
 
