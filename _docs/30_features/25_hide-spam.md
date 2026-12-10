@@ -10,7 +10,7 @@ last_modified_at: 2026-10-17
 
 Simple Analytics lets you hide referral spam with a filter on your website's view. You don't need to set up complex rules or delete any data.
 
-The filter applies to your dashboard and to the data you get through our APIs, including future page views. Filters don't delete data. If you remove the filter later, the hidden page views show up again.
+The filter applies to your dashboard and to the data you get through our APIs, including future pageviews. Filters don't delete data. If you remove the filter later, the hidden pageviews show up again.
 
 Let's say you have referral SPAM from _"free-traffic.example"_. To hide it from your dashboard:
 
@@ -20,10 +20,10 @@ Let's say you have referral SPAM from _"free-traffic.example"_. To hide it from 
 
 1. This opens the **Add filters** step of your website's view. Add a filter on the referrer, choose **is not**, and enter the spam domain.
 
-1. Check the number of page views below the filters. It shows how many page views match your filters, so you can see the result before you save.
+1. Check the number of pageviews below the filters. It shows how many pageviews match your filters, so you can see the result before you save.
 
    <img class="border" src="/images/hide-spam-view-filter.png" alt="Referrer filter in the view editor with the number of matching page views">
 
 1. Go through the next step and click **Update view**.
 
-> You can also hide page views based on other fields, like the page path or UTM codes. Go to [the filters of your view](https://simpleanalytics.com/select-website/edit), add a filter, and save the view.
+> You can also hide pageviews based on other fields, like the page path or UTM codes. Go to [the filters of your view](https://simpleanalytics.com/select-website/edit), add a filter, and save the view.

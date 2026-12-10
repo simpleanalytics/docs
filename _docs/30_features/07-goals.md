@@ -28,7 +28,7 @@ It's a good but simple introduction, but if you want to make the most of your go
 
 ## Funnel
 
-In our next video, we'll show you how to set up a new goal with a filter that targets page views from the home page. We'll also demonstrate how to add an additional step to the goal by filtering page views from the pricing page. This will give you a more comprehensive view of how your pricing page is performing.
+In our next video, we'll show you how to set up a new goal with a filter that targets pageviews from the home page. We'll also demonstrate how to add an additional step to the goal by filtering pageviews from the pricing page. This will give you a more comprehensive view of how your pricing page is performing.
 
 {%
   include video.html
@@ -47,7 +47,7 @@ Go to [your dashboard](https://simpleanalytics.com/select-website), click on **G
 |---------------------|----------|-------------|
 | Date & time         | date     | The date of the data point |
 | Path                | string   | The path of the data point |
-| Is unique           | boolean  | Is this page view unique |
+| Is unique           | boolean  | Is this pageview unique  |
 | UTM source          | string   | UTM source (specify via `ref=` or `utm_source` in your URL) |
 | UTM medium          | string   | UTM medium (specify via `utm_medium` in your URL) |
 | UTM campaign        | string   | UTM campaign (specify via `utm_campaign` in your URL) |

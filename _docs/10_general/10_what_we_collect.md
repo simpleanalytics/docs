@@ -39,7 +39,7 @@ Our unique detection of visits is quite unique itself. Most services use cookies
 
 We detect a unique visit based on the hostname of the _referrer_ of the page. When a user comes from one domain to another, their browser shares the previous domain with the next. If the current page's domain is the same as the one in the _referrer_, we know it's a non-unique visit.
 
-[Read more](/uniques) on how we register unique page views.
+[Read more](/uniques) on how we register unique pageviews.
 
 ### Timestamps
 
@@ -117,11 +117,11 @@ Devices are set to a certain language. We collect the language of the device bei
 
 ### IDs
 
-The first ID, data point ID, is a technical ID. When a visitor lands on a page, we send a request to our server. When we measure [time on page](/explained/time-on-page) we need to send a request at the end of a page view. To link those two requests together we match them with an ID. The data point ID. If time on page is not relevant, we can drop this ID.
+The first ID, data point ID, is a technical ID. When a visitor lands on a page, we send a request to our server. When we measure [time on page](/explained/time-on-page) we need to send a request at the end of a pageview. To link those two requests together we match them with an ID. The data point ID. If time on page is not relevant, we can drop this ID.
 
 The second ID, page ID, is used to link multiple events (if a customer collects them) together. Let's say you have 2 events on the same page, you can then combine them together. This is not used by most customers. This page ID will be reset after every page.
 
-The third ID, page-load ID, is a random in-memory ID used to link events and page views sent during one actual page load. On a SPA (Single Page Application), History API route changes do not reload the document, so consecutive virtual pages share the same page-load ID. Reloading, navigating to a new document, or closing the page ends the page load. On a website without SPA or History API navigation, every page gets a new page-load ID.
+The third ID, page-load ID, is a random in-memory ID used to link events and pageviews sent during one actual page load. On a SPA (Single Page Application), History API route changes do not reload the document, so consecutive virtual pages share the same page-load ID. Reloading, navigating to a new document, or closing the page ends the page load. On a website without SPA or History API navigation, every page gets a new page-load ID.
 
 We previously called this value a session ID. That name can suggest a conventional analytics session that continues across page loads, while this ID does not. Its field is still named `session_id` in exports and APIs, and the [ignore metrics](/ignore-metrics) setting still uses `session`.
 
@@ -195,7 +195,7 @@ When a visitor scrolls on a page we record how far they scrolled. We do store th
 
 ### Script settings
 
-We send some script settings along with the page view. To identify the embed script and check if the page view comes from a robot. The script settings include things like `version: script_version_2`, `robot: true`. From script version 12, we also send the URL of the embed script without its query string.
+We send some script settings along with the pageview. To identify the embed script and check if the pageview comes from a robot. The script settings include things like `version: script_version_2`, `robot: true`. From script version 12, we also send the URL of the embed script without its query string.
 
 ### Do Not Track
 

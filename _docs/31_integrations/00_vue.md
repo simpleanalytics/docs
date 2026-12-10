@@ -17,7 +17,7 @@ Are you using Vue 2? Install version 2 with `npm install simple-analytics-vue@2.
 
 ## Add the plugin to your app
 
-Import the plugin and add it to your app with `app.use`. You can add a `skip` option which will define when page views should be skipped. This can be useful if you want to skip page views from yourself when developing your app.
+Import the plugin and add it to your app with `app.use`. You can add a `skip` option which will define when pageviews should be skipped. This can be useful if you want to skip pageviews from yourself when developing your app.
 
 ```js
 import { createApp } from "vue";

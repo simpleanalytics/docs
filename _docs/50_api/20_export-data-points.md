@@ -11,7 +11,7 @@ last_modified_at: 2026-11-13
 fields: added_iso,country_code,datapoint,device_type,path,query,query_and_path,session_id,utm_source,utm_campaign,utm_content,utm_medium
 ---
 
-With this API you can export raw data points (without sampling). Data points are page views and events. Use the [`type` parameter](#query-parameters) to export page views (the default), events, or both. Define a date range and it pulls out the data. The response will only include the selected fields.
+With this API you can export raw data points (without sampling). Data points are pageviews and events. Use the [`type` parameter](#query-parameters) to export pageviews (the default), events, or both. Define a date range and it pulls out the data. The response will only include the selected fields.
 
 > We now call the short-lived value formerly known as a session ID a **page-load ID**. The export field is still named `session_id`. It groups data only within one actual page load; it is not stored on the visitor's device and does not continue across reloads or full navigations.
 
@@ -25,16 +25,16 @@ When using the API, it's recommended [to generate the export URL](/api/helpers#g
 
 | Field               | Type    | Description                                                                                                                                                |
 | ------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| added_unix          | number  | The time of the page view in UNIX time format                                                                                                              |
-| added_iso           | date    | The time of the page view in ISO8601 format                                                                                                                |
+| added_unix          | number  | The time of the pageview in UNIX time format                                                                                                               |
+| added_iso           | date    | The time of the pageview in ISO8601 format                                                                                                                 |
 | added_date          | date    | The date of the data point in `YYYY-MM-DD` format (UTC)                                                                                                    |
 | hostname            | string  | The hostname of the website                                                                                                                                |
 | hostname_original   | string  | When the hostname is overwritten, we store the original hostname                                                                                           |
-| path                | string  | The path of the page view                                                                                                                                  |
+| path                | string  | The path of the pageview                                                                                                                                   |
 | query               | string  | The query parameters of the URL                                                                                                                            |
 | path_and_query      | string  | The path followed by the query parameters                                                                                                                  |
-| is_unique           | boolean | Is this page view unique                                                                                                                                   |
-| is_robot            | boolean | Is page view visited by a robot or crawler                                                                                                                 |
+| is_unique           | boolean | Is this pageview unique                                                                                                                                    |
+| is_robot            | boolean | Is pageview visited by a robot or crawler                                                                                                                  |
 | document_referrer   | string  | The [JavaScript `document.referrer`](https://developer.mozilla.org/en-US/docs/Web/API/Document/referrer) of the page                                       |
 | referrer_hostname   | string  | The hostname of the referrer (normalized)                                                                                                                  |
 | referrer_path       | string  | The path of the referrer                                                                                                                                   |
@@ -58,8 +58,8 @@ When using the API, it's recommended [to generate the export URL](/api/helpers#g
 | os_version          | string  | OS version (do note this is a string)                                                                                                                      |
 | lang_region         | string  | The region part of [navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language)                                       |
 | lang_language       | string  | The language part of [navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language)                                     |
-| uuid                | string  | A UUID v4 of the page view (this is not always unique)                                                                                                     |
-| datapoint           | string  | The event name, or `pageview` for page views (only with `type=events` or `type=all`)                                                                       |
+| uuid                | string  | A UUID v4 of the pageview (this is not always unique)                                                                                                      |
+| datapoint           | string  | The event name, or `pageview` for pageviews (only with `type=events` or `type=all`)                                                                        |
 | session_id          | string  | Legacy field name for the page-load ID; retained for backward compatibility                                                                                |
 | metadata.\*\*\*     | N/A     | Metadata are your own specified fields followed by a type (e.g. `project_text`)                                                                            |
 
@@ -72,7 +72,7 @@ Data like `scrolled_percentage` and `duration_seconds` is not always added becau
 <summary>Deprecated fields</summary>
 <div markdown="1">
 
-These fields are deprecated but we keep them for backward compatibility. It's recommended to not use them for new projects. You can only select them in `fields` when you leave out the `version` parameter. If you leave out `fields`, page view exports return them by default.
+These fields are deprecated but we keep them for backward compatibility. It's recommended to not use them for new projects. You can only select them in `fields` when you leave out the `version` parameter. If you leave out `fields`, pageview exports return them by default.
 
 | Field               | Description                                                           |
 | ------------------- | --------------------------------------------------------------------- |
@@ -81,7 +81,7 @@ These fields are deprecated but we keep them for backward compatibility. It's re
 | referrer_raw        | We replaced this with document_referrer                               |
 | device_width_pixels | We replaced this with viewport_width                                  |
 | device_width        | We replaced this with viewport_width                                  |
-| source              | What is the source of this page view, mostly `js` from our JavaScript |
+| source              | What is the source of this pageview, mostly `js` from our JavaScript  |
 
 </div>
 </details>
@@ -103,7 +103,7 @@ In short: apply an `Api-Key`-header where the key starts with `sa_api_key_...`. 
 | `end`      | The end date in the same format (defaults to today)                                                                                                                |
 | `timezone` | The time zone of the dates, like `Europe/Amsterdam` (defaults to `UTC`)                                                                                            |
 | `fields`   | A comma separated list of [fields](#selecting-fields) to export. Always specify it: without it, you get a legacy set of fields, and `type=all` returns an error                                                                                                    |
-| `type`     | `pageviews` (default), `events`, or `all` for page views and events                                                                                                |
+| `type`     | `pageviews` (default), `events`, or `all` for pageviews and events                                                                                                 |
 | `format`   | `csv` (default), `csv-excel`, `tsv`, `json`, `ndjson`, `parquet`, or `avro` (see [formats](#formats))                                                              |
 | `robots`   | Set to `true` to include data points from robots (defaults to `false`)                                                                                             |
 | `version`  | The version of the API (the latest version is `{{ site.api_version }}`). Without a version, the deprecated fields are available                                    |
@@ -200,7 +200,7 @@ To export hourly data, append the hour to your date in the format `YYYY-MM-DDTHH
 - Both `start` and `end` parameters must include the hour
 - The start and end dates must be the same (you can only export hourly data for a single day at a time)
 - Hours must be between 00 and 23
-- The hours are in the timezone you specify in the `timezone` parameter
+- The hours are in the time zone you specify in the `timezone` parameter
 
 **Example:**
 

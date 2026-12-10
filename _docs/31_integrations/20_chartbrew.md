@@ -45,7 +45,7 @@ Now that we have a connection, it's time to brew some charts!
 
 ## Create a time-series chart
 
-Next, we will create a time-series chart showing the number of visitors and page views for the website. Head over to the dashboard of the new project and add a new chart called "Site stats" and then create a dataset called "Page views".
+Next, we will create a time-series chart showing the number of visitors and pageviews for the website. Head over to the dashboard of the new project and add a new chart called "Site stats" and then create a dataset called "Page views".
 
 <img class="border" src="/images/chartbrew-create-data-set.png" alt="Create data set in Chartbrew" />
 
@@ -65,13 +65,13 @@ We can configure the API call we're making to the Simple Analytics connection in
 
 <p class="caption">Making the first request to the API</p>
 
-The data we get gives us a **histogram** array that contains the page views and visitors. The first dataset we created is for the Page Views so let's display this on the chart.
+The data we get gives us a **histogram** array that contains the pageviews and visitors. The first dataset we created is for the Page Views so let's display this on the chart.
 
-When you press "Done", you will see a straight line on the chart. This is because Chartbrew tries to do a **count** operation by default. Change the operation on the **Y-Axis** with "No operation". The chart will show all the page views like in the API response.
+When you press "Done", you will see a straight line on the chart. This is because Chartbrew tries to do a **count** operation by default. Change the operation on the **Y-Axis** with "No operation". The chart will show all the pageviews like in the API response.
 
 <img class="border" src="/images/chartbrew-y-axis.png" alt="Y-axis in Chartbrew" />
 
-<p class="caption">And we have a time-series that shows the page views</p>
+<p class="caption">And we have a time-series that shows the pageviews</p>
 
 To display the number of visitors we need to create a new dataset. Click on "Add a new dataset" and name it **Visitors**. We need to make the same API call we did previously, but instead of selecting **pageviews** as the **Y-Axis**, we select the **visitors**.
 
@@ -79,7 +79,7 @@ To display the number of visitors we need to create a new dataset. Click on "Add
 
 <p class="caption">Added Visitors as an extra dataset</p>
 
-Here we go, a time-series chart that shows the page views and visitors. You can further customize the colors in the **Appearance** tab if you wish.
+Here we go, a time-series chart that shows the pageviews and visitors. You can further customize the colors in the **Appearance** tab if you wish.
 
 ## Creating a table to show the referrals
 

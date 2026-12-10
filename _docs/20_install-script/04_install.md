@@ -20,7 +20,7 @@ Cloudflare has deprecated Cloudflare Apps, so you can no longer install our [Clo
 
 ## Framework plugins
 
-For most frameworks, you can include the script. We magically track page views, so you don't have to change your app code. [Read on how we do that](/trigger-custom-page-views). For some, we got requests to create a plugin for them.
+For most frameworks, you can include the script. We magically track pageviews, so you don't have to change your app code. [Read on how we do that](/trigger-custom-page-views). For some, we got requests to create a plugin for them.
 
 Get our official plugins for these frameworks:
 

@@ -22,7 +22,7 @@ If you don't add the `data-collect-dnt` attribute we will not record visits from
 
 ## Enable collecting DNT visits for noscript.gif pixel
 
-If you use our [noscript.gif](/without-javascript) to collect page views you can also enable collecting DNT visits. Just append `collect-dnt=true` to the pixel. Read more on [the collect without JavaScript page](/without-javascript).
+If you use our [noscript.gif](/without-javascript) to collect pageviews you can also enable collecting DNT visits. Just append `collect-dnt=true` to the pixel. Read more on [the collect without JavaScript page](/without-javascript).
 
 If you encounter issues, don't hesitate to contact us via [our support channels](https://simpleanalytics.com/contact).
 

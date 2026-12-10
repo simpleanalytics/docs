@@ -20,6 +20,6 @@ If your website uses a [Content Security Policy](/csp), add `img-src simpleanaly
 
 We regularly check if your website shows the badge. If we can't find it, we email you and show a notice in your dashboard. You then have 14 days to add the badge.
 
-If the badge is still missing after those 14 days, we lock dashboard data, API access, and exports for that website. This also affects public dashboards and embedded charts. We keep collecting your page views and events while access is locked.
+If the badge is still missing after those 14 days, we lock dashboard data, API access, and exports for that website. This also affects public dashboards and embedded charts. We keep collecting your pageviews and events while access is locked.
 
 After you add the badge, click **Check badge again** in the dashboard notice. When we find the badge, access returns right away.

@@ -18,11 +18,11 @@ Add the script to every page, for example just before `</body>`. Replace `exampl
 <script async data-hostname="example.com" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 ```
 
-Always set `data-hostname`. Page views on localhost and on preview or staging URLs then count for the website, so you can test the script before the website is live. See [overwrite domain name]({{ site.url }}/overwrite-domain-name).
+Always set `data-hostname`. Pageviews on localhost and on preview or staging URLs then count for the website, so you can test the script before the website is live. See [overwrite domain name]({{ site.url }}/overwrite-domain-name).
 
 Does the website use a [custom domain]({{ site.url }}/bypass-ad-blockers) for Simple Analytics? Load the script from that domain instead: `https://<custom domain>/latest.js`.
 
-Has the platform or framework a guide or plugin below? Use it instead of the script tag above, with the same hostname, so the script isn't added twice. Single-page apps don't need extra code, the script tracks page views when the URL changes. With hash routing (`/#/page`), add `data-mode="hash"`, see [hash mode]({{ site.url }}/hash-mode). Is the platform not listed? Add the script to the template or layout every page uses.
+Has the platform or framework a guide or plugin below? Use it instead of the script tag above, with the same hostname, so the script isn't added twice. Single-page apps don't need extra code, the script tracks pageviews when the URL changes. With hash routing (`/#/page`), add `data-mode="hash"`, see [hash mode]({{ site.url }}/hash-mode). Is the platform not listed? Add the script to the template or layout every page uses.
 
 Hosted platforms:
 
@@ -51,21 +51,21 @@ With a custom domain, allow that domain instead of both. The Free plan badge als
 ## 3. Check that it works
 
 1. Open a page with the script in a browser and find the `simple.gif` request, in DevTools or with the Chrome DevTools Protocol. Its `simple-analytics-feedback` response header says:
-   - `Thanks for sending this page view!`: page views work.
-   - `Thanks for sending this event!` or `Thanks for sending this additional data!` (sent when leaving a page): that request works, but also check the page view request.
+   - `Thanks for sending this page view!`: pageviews work.
+   - `Thanks for sending this event!` or `Thanks for sending this additional data!` (sent when leaving a page): that request works, but also check the pageview request.
    - `Website not registered in Simple Analytics, dropping request`: the hostname that was sent isn't added to Simple Analytics, check `data-hostname`.
    - `IP in excluded IP list for website`: the website settings exclude this IP address.
    - Anything else explains what is wrong.
 2. No `simple.gif` request? Check the console for `Simple Analytics:` warnings and Content Security Policy errors.
-3. Avoid replaying the `simple.gif` request with curl or other tools, because it adds fake page views. Only do that when nothing else works, and tell the user.
+3. Avoid replaying the `simple.gif` request with curl or other tools, because it adds fake pageviews. Only do that when nothing else works, and tell the user.
 
-JavaScript on the page can't read this header. Server-side page views, like `trackPageview` in Next.js middleware, don't show up in the browser at all.
+JavaScript on the page can't read this header. Server-side pageviews, like `trackPageview` in Next.js middleware, don't show up in the browser at all.
 
-With access to Simple Analytics, through its [MCP tools]({{ site.url }}/mcp) or a token the user approved, `check_installation` checks the live website and `get_recent_hits` shows the latest page views and events.
+With access to Simple Analytics, through its [MCP tools]({{ site.url }}/mcp) or a token the user approved, `check_installation` checks the live website and `get_recent_hits` shows the latest pageviews and events.
 
 Headless browsers, like the ones AI agents use, can count as robots. Simple Analytics stores robots but doesn't show them in the dashboard, so a test visit by an agent might only show up in the recent hits, marked as a robot.
 
-If the recent hits show nothing, that doesn't mean the installation failed. A page view that got `Thanks for sending this page view!` is almost always stored, also when the website isn't added yet. Hits of new websites can take longer to show up because of caching or DNS changes.
+If the recent hits show nothing, that doesn't mean the installation failed. A pageview that got `Thanks for sending this page view!` is almost always stored, also when the website isn't added yet. Hits of new websites can take longer to show up because of caching or DNS changes.
 
 ## 4. Collect the right data
 
@@ -76,7 +76,7 @@ If the recent hits show nothing, that doesn't mean the installation failed. A pa
 
 ## How the data works
 
-- **Visitors are [unique pageviews]({{ site.url }}/explained/unique-visits),** not people. A page view is unique when it has no referrer or comes from another website. Simple Analytics uses no cookies or identifiers, so it needs no cookie banner. Other tools on the website might.
+- **Visitors are [unique pageviews]({{ site.url }}/explained/unique-visits),** not people. A pageview is unique when it has no referrer or comes from another website. Simple Analytics uses no cookies or identifiers, so it needs no cookie banner. Other tools on the website might.
 - **Each step of a [goal]({{ site.url }}/goals) counts the matching data on its own.** Visitors don't have to go through the earlier steps, so a later step can be higher than an earlier one.
 
 Need help? See [our support channels](https://simpleanalytics.com/contact).

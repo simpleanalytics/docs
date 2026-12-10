@@ -20,7 +20,7 @@ To get started quickly:
 - [Add Simple Analytics to your website](https://docs.simpleanalytics.com/script)
 - [Import your Google Analytics data](https://docs.simpleanalytics.com/import-google-analytics-data)
 - [Set up your events](https://docs.simpleanalytics.com/events)
-- [Read more about compliance and the datapoints that we collect](https://docs.simpleanalytics.com/introduction-to-legal)
+- [Read more about compliance and the data points that we collect](https://docs.simpleanalytics.com/introduction-to-legal)
 
 Looking for a troubleshooting guide? [Here you go](https://www.simpleanalytics.com/blog/debug-simple-analytics-script). If you have any other questions, just let us know [here](https://dashboard.simpleanalytics.com/contact).
 

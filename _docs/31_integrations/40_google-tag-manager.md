@@ -34,7 +34,7 @@ If you prefer text instructions, follow this guide:
 1. Select "Initialization - All Pages"
 1. Click "Save" to save the tag
 
-Now you added the Simple Analytics Tag with a trigger. Next, you can preview or submit the changes and your page views will be collected in Simple Analytics. Make sure to have a website set up in Simple Analytics to collect the data.
+Now you added the Simple Analytics Tag with a trigger. Next, you can preview or submit the changes and your pageviews will be collected in Simple Analytics. Make sure to have a website set up in Simple Analytics to collect the data.
 
 ## Custom domain
 

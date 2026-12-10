@@ -10,7 +10,7 @@ redirect_from:
 
 Not collecting any information would be silly and unrealistic for an analytics tool. We collect information necessary to show you simple analytics, but unlike other analytics tools, we don’t collect more than is absolutely necessary. Here is a list of what we **do and don’t** collect from your visitors.
 
-With every page view, we collect some metrics. We never track visitors, so the data below is never linked to one specific visitor.
+With every pageview, we collect some metrics. We never track visitors, so the data below is never linked to one specific visitor.
 
 You can limit the metrics we collect via our [ignore metrics](https://docs.simpleanalytics.com/ignore-metrics)\-feature.
 
@@ -53,7 +53,7 @@ We collect three IDs:
 1. ID of the page <span class="rating scaled"><svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#65aed7"/></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><path fill="#65aed7" fill-rule="evenodd" d="M12 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24Zm0-5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z" /></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><path fill="#65aed7" fill-rule="evenodd" d="M12 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24Zm0-5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z" /></svg> Less important</span>
 1. ID of the page load <span class="rating scaled"><svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#65aed7"/></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><path fill="#65aed7" fill-rule="evenodd" d="M12 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24Zm0-5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z" /></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><path fill="#65aed7" fill-rule="evenodd" d="M12 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24Zm0-5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z" /></svg> Less important</span>
 
-The page-load ID is a random in-memory ID used to link events and page views sent during one actual page load. SPA History API route changes share the same ID because they do not reload the document. Reloading, navigating to a new document, or closing the page resets it. On a website without SPA or History API navigation, every page gets a new page-load ID.
+The page-load ID is a random in-memory ID used to link events and pageviews sent during one actual page load. SPA History API route changes share the same ID because they do not reload the document. Reloading, navigating to a new document, or closing the page resets it. On a website without SPA or History API navigation, every page gets a new page-load ID.
 
 We previously called this value a session ID. The name could suggest a conventional analytics session that continues across page loads, while this ID does not. Its field is still named `session_id` in exports and APIs.
 

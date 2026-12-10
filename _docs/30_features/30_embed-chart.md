@@ -9,7 +9,7 @@ redirect_from:
 last_modified_at: 2022-04-14
 ---
 
-Simple Analytics allows you to embed a chart of your public website statistics on your website. In this chart we show you the visitors (<span id="visitors">...</span>) and page views (<span id="pageviews">...</span>) of simpleanalytics.com:
+Simple Analytics allows you to embed a chart of your public website statistics on your website. In this chart we show you the visitors (<span id="visitors">...</span>) and pageviews (<span id="pageviews">...</span>) of simpleanalytics.com:
 
 <div
   id="chart-id"
@@ -140,7 +140,7 @@ You can apply the `data-` settings from [customize](#customize) on the `<script>
 
 ## Spikes
 
-It happens that some data has huge spikes. This is great traffic-wise, but you might want to cut off the spike in the chart to make more sense out of your data before and after the spikes. You can change this with the `y-max` parameter. To limit your chart to – let's say 50,000 page views – you can add it like this to your `<div>`-tag: `data-y-max="50000"`.
+It happens that some data has huge spikes. This is great traffic-wise, but you might want to cut off the spike in the chart to make more sense out of your data before and after the spikes. You can change this with the `y-max` parameter. To limit your chart to – let's say 50,000 pageviews – you can add it like this to your `<div>`-tag: `data-y-max="50000"`.
 
 ## Pages specific
 

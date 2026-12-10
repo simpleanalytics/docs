@@ -42,11 +42,11 @@ While most people browse the internet with JavaScript enabled, there are still s
 
 ## Developers
 
-With Simple Analytics you don't need to manually trigger page views in SPA. We automatically trigger page views in [_Single Page Apps_ (SPA's)](/trigger-custom-page-views) like React, Vue, and Angular. You can also use [hash navigation](/hash-mode) to trigger page views.
+With Simple Analytics you don't need to manually trigger pageviews in SPA. We automatically trigger pageviews in [_Single Page Apps_ (SPA's)](/trigger-custom-page-views) like React, Vue, and Angular. You can also use [hash navigation](/hash-mode) to trigger pageviews.
 
 Some people like a very light script. All our scripts are heavily compressed and we have [an extra light](/light) version.
 
-To test the script on localhost or a preview URL, set `data-hostname` to the hostname of your website. Page views there then count for that website, so you can check the requests before your website is live. See [overwrite domain name](/overwrite-domain-name).
+To test the script on localhost or a preview URL, set `data-hostname` to the hostname of your website. Pageviews there then count for that website, so you can check the requests before your website is live. See [overwrite domain name](/overwrite-domain-name).
 
 <!-- prettier-ignore -->
 ```html

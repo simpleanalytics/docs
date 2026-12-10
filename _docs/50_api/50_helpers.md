@@ -26,7 +26,7 @@ https://simpleanalytics.com/simpleanalytics.com.json?version={{ site.api_version
 
 ## Generate export URL
 
-We created a simple interface where you can generate the export URL for events (and page views).
+We created a simple interface where you can generate the export URL for events (and pageviews).
 
 {%
   include video.html

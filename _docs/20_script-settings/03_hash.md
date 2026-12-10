@@ -15,6 +15,6 @@ To allow the script to detect those hash changes you can add `data-mode="hash"` 
 <script data-mode="hash" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 ```
 
-This way the Simple Analytics script knows it should detect hash changes and records them as page views. We still drop everything after the question mark, but we keep the hash.
+This way the Simple Analytics script knows it should detect hash changes and records them as pageviews. We still drop everything after the question mark, but we keep the hash.
 
 If you encounter issues, don't hesitate to contact us via [our support channels](https://simpleanalytics.com/contact).

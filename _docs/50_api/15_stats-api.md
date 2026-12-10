@@ -44,9 +44,9 @@ The complete list of all query params you can use with the latest Stats API.
 - `metadata.<key>` filters by an exact metadata value (version 6 and later)
 - `interval` for histogram field: `hour`, `day`, `week`, `month`, or `year` (`hour` added in version 6)
 - `fields` a comma separated list of fields you want to get returned:
-  - `pageviews` the total amount of page views in the specified period
-  - `visitors` the total amount of visitors (unique page views) in the specified period
-  - `histogram` an array with page views and visitors per day (or per `interval`)
+  - `pageviews` the total amount of pageviews in the specified period
+  - `visitors` the total amount of visitors (unique pageviews) in the specified period
+  - `histogram` an array with pageviews and visitors per day (or per `interval`)
   - `pages` a list of the most visited pages (to filter by pages, see [the filters](#get-data-for-specific-pages))
   - `countries` a list of country codes
   - `referrers` a list of referrers (normalized)
@@ -92,7 +92,7 @@ These filters also apply to results selected with the `events` query parameter.
 
 Starting with version 6, you can filter Stats API results by [metadata](/metadata) with a `metadata.<key>` query parameter. The key can contain only letters, numbers, and underscores (`[a-zA-Z0-9_]+`). Use the normalized metadata key without its storage type suffix, such as `_text`, `_int`, `_bool`, or `_date`.
 
-For example, this request only returns page views where the `app_id` metadata value is `nl-123`:
+For example, this request only returns pageviews where the `app_id` metadata value is `nl-123`:
 
 ```
 https://simpleanalytics.com/example.com.json?version=6&fields=histogram&metadata.app_id=nl-123
