@@ -43,7 +43,7 @@ The response looks like this:
 }
 ```
 
-`own_hostname` is the custom domain used to [bypass ad-blockers](/bypass-ad-blockers). `pageviews` and `events` estimate the number of page views and events per 30 days, based on recent usage.
+`own_hostname` is the custom domain used to [bypass ad-blockers](/bypass-ad-blockers). `pageviews` and `events` estimate the number of pageviews and events per 30 days, based on recent usage.
 
 ## Add a website
 

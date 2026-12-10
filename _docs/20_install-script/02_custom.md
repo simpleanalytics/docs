@@ -1,15 +1,15 @@
 ---
-title: Trigger custom page views
+title: Trigger custom pageviews
 category: install-script
 permalink: /trigger-custom-page-views
 last_modified_at: 2026-10-29
 ---
 
-Normally you want to trigger a custom page view for _Single Page Apps_ (SPAs) like React, Vue, and Angular. Because pages are not completely reloaded on navigation we need a way to track those navigations as page views.
+Normally you want to trigger a custom pageview for _Single Page Apps_ (SPAs) like React, Vue, and Angular. Because pages are not completely reloaded on navigation we need a way to track those navigations as pageviews.
 
-For some analytics tools like Google Analytics you need to trigger a page view via their script. For Simple Analytics this is different.
+For some analytics tools like Google Analytics you need to trigger a pageview via their script. For Simple Analytics this is different.
 
-> With Simple Analytics there is **no** need to implement anything to detect page views in SPAs. It all works out of the box.
+> With Simple Analytics there is **no** need to implement anything to detect pageviews in SPAs. It all works out of the box.
 
 <details>
 <summary>Technical explanation</summary>
@@ -49,7 +49,7 @@ You can read our source code [on GitHub](https://github.com/simpleanalytics/scri
 
 ## Use custom collection anyway
 
-There might be a situation where you don't want to auto collect page views. When you add the `data-auto-collect="false"` attribute, the script doesn't send page views by itself and you send them with the `sa_pageview` function. When you call this function, the script will send a page view with the path you give as a parameter. If you don't give a path it will use `window.location.pathname` as a default. This only works with `latest.js`, not with our [light script](/light).
+There might be a situation where you don't want to auto collect pageviews. When you add the `data-auto-collect="false"` attribute, the script doesn't send pageviews by itself and you send them with the `sa_pageview` function. When you call this function, the script will send a pageview with the path you give as a parameter. If you don't give a path it will use `window.location.pathname` as a default. This only works with `latest.js`, not with our [light script](/light).
 
 ```html
 <script>
@@ -74,18 +74,18 @@ There might be a situation where you don't want to auto collect page views. When
 /></noscript>
 ```
 
-You can add [metadata](/metadata) to the page view with a second argument:
+You can add [metadata](/metadata) to the pageview with a second argument:
 
 ```js
 window.sa_pageview("/pricing", { plan: "pro" });
 ```
 
-If you call `sa_pageview` with the same path as the previous page view, we don't send it again.
+If you call `sa_pageview` with the same path as the previous pageview, we don't send it again.
 
 From script version 12:
 
-- `sa_pageview` is also available when we collect page views automatically.
-- You can pass a callback as the last argument. It runs after the page view is sent, and also when we skip it (for example, for the same path or an [ignored page](/ignore-pages)):
+- `sa_pageview` is also available when we collect pageviews automatically.
+- You can pass a callback as the last argument. It runs after the pageview is sent, and also when we skip it (for example, for the same path or an [ignored page](/ignore-pages)):
 
   ```js
   window.sa_pageview("/pricing", { plan: "pro" }, function () {
@@ -93,7 +93,7 @@ From script version 12:
   });
   ```
 
-- You can add a query string to the path, for example `/pricing?utm_source=newsletter`. We treat it like the query string of a normal page view. The same path with a different query string counts as a new page view.
+- You can add a query string to the path, for example `/pricing?utm_source=newsletter`. We treat it like the query string of a normal pageview. The same path with a different query string counts as a new pageview.
 - With a [custom namespace](/events#the-variable-sa_event-is-already-used), the function uses that namespace, for example `ba_pageview`. `sa_pageview` stays available unless your website already uses that name.
 
 If you encounter issues, don't hesitate to contact us via [our support channels](https://simpleanalytics.com/contact).

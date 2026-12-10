@@ -11,13 +11,13 @@ last_modified_at: 2026-10-17
 WP Full Picture lets you:
 
 * Load Simple Analytics only in specific countries. Simply enable geolocation module and choose countries that you want to use SA in
-* Do not track page views until pages are actually viewed (e.g. when they are opened in tabs). This works out-of-the-box with no extra setup.
+* Do not track pageviews until pages are actually viewed (e.g. when they are opened in tabs). This works out-of-the-box with no extra setup.
 * Turn off tracking for specific user roles and users who are not logged in ([more information](https://wpfullpicture.com/support/documentation/how-to-exclude-users-from-tracking/))
 * See traffic from some Android applications ([requires extra setup](https://wpfullpicture.com/support/documentation/how-to-get-better-traffic-sources-information/))
 * Use custom domain for bypassing ad-blockers (after setting it up as [described here](https://docs.simpleanalytics.com/bypass-ad-blockers))
 * Join traffic data from multiple websites under one domain without the need to [modify the script](https://docs.simpleanalytics.com/overwrite-domain-name)
 * Run on localhost without having to modify the script
-* Track single-page websites (clicks on navigation links that scroll to different parts of the page will be counted as different page views)
+* Track single-page websites (clicks on navigation links that scroll to different parts of the page will be counted as different pageviews)
 
 > See the plugin in action on a temporary WordPress website on tastewp.com. Simply [click this link to generate a new test site](https://tastewp.com/new?pre-installed-plugin-slug=full-picture-analytics-cookie-notice&redirect=plugins.php&ni=true).
 

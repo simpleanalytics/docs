@@ -8,7 +8,7 @@ last_modified_at: 2026-10-17
 
 By default, we block robots based on their user agent and some traces they leave in the browser by default. For most robots, this works great, but some slip through the cracks. We added *advanced robot blocking* to prevent those robots from polluting your data.
 
-It works by having an extensive list of known IPs of data centers (from Udger, Google Cloud, Amazon AWS,  Microsoft Azure). This list does not contain the IPs of your visitors. Before we store a data point, we check if the IP matches this list of IPs of data centers. If it does, we tag the datapoint as being from a robot. We never store (not even a hashed version of) the IPs of your visitors.
+It works by having an extensive list of known IPs of data centers (from Udger, Google Cloud, Amazon AWS,  Microsoft Azure). This list does not contain the IPs of your visitors. Before we store a data point, we check if the IP matches this list of IPs of data centers. If it does, we tag the data point as being from a robot. We never store (not even a hashed version of) the IPs of your visitors.
 
 The advanced robot blocking setting works for all websites in your account.
 

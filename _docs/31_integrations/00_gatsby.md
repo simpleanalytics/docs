@@ -14,7 +14,7 @@ npm install gatsby-plugin-simple-analytics --save-dev
 
 ## What does it do
 
-It tracks page views with support for `pushState` navigation. It sends the data to [Simple Analytics](https://simpleanalytics.com) and it will be available in your dashboard. You need a Simple Analytics account for it to work.
+It tracks pageviews with support for `pushState` navigation. It sends the data to [Simple Analytics](https://simpleanalytics.com) and it will be available in your dashboard. You need a Simple Analytics account for it to work.
 
 ## How to use
 

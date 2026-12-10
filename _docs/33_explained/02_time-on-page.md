@@ -51,19 +51,19 @@ The dataset of _time on page_ can have a lot of outliers. There could be a visit
 
 At Simple Analytics we researched what the best way would be to have an accurate number representing the _time on page_ without including those extreme outliers. Where other tools use average we calculate the median for all the _time on page_ entries.
 
-| Page view #                 | 1   | 2   | 3   | 4   | 5    |
+| Pageview #                  | 1   | 2   | 3   | 4   | 5    |
 | --------------------------- | --- | --- | --- | --- | ---- |
 | _Time on page_ (in seconds) | 10  | 20  | 15  | 10  | 1000 |
 
-When you calculate the average you sum all numbers and divide it by the amount of page views. 10 + 20 + 15 + 10 + 1000 = 1055. 1055 / 5 = 211. **The average for _time on page_ for all 5 page views is 211 seconds.**
+When you calculate the average you sum all numbers and divide it by the amount of pageviews. 10 + 20 + 15 + 10 + 1000 = 1055. 1055 / 5 = 211. **The average for _time on page_ for all 5 pageviews is 211 seconds.**
 
-When calculating the median, you sort the numbers from low to high and pick the middle number. In this case, we sort the numbers like this: 10, 10, 15, 20, 1000. Then we pick the middle number: 15. **The median for all 5 page views is 15 seconds.**
+When calculating the median, you sort the numbers from low to high and pick the middle number. In this case, we sort the numbers like this: 10, 10, 15, 20, 1000. Then we pick the middle number: 15. **The median for all 5 pageviews is 15 seconds.**
 
 We believe (and our customers with us) the more accurate number for the above dataset is 15 seconds. Those 1000 seconds represent likely somebody that left their computer running while not actively interacting with the website.
 
 ### Bounce rate and bots
 
-To make the _time on page_ more accurate, we exclude the page views with a _time on page_ **lower than 5 seconds**. We see those visits as bounced visits and don't include them in the _time on page_ metric. Page views that have a _time on page_ lower than 5 seconds will be visible in all other metrics and the charts. Just not included in the _time on page_ metric.
+To make the _time on page_ more accurate, we exclude the pageviews with a _time on page_ **lower than 5 seconds**. We see those visits as bounced visits and don't include them in the _time on page_ metric. Pageviews that have a _time on page_ lower than 5 seconds will be visible in all other metrics and the charts. Just not included in the _time on page_ metric.
 
 We exclude bots from all our stats (although you have the [ability to download them](/export-data)).
 

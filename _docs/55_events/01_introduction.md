@@ -37,7 +37,7 @@ This little snippet creates a simple function called `sa_event` that queues your
 
 ## Install script
 
-The next part is probably already on your page for collecting page views. If not, add it in your `<body>`-tag:
+The next part is probably already on your page for collecting pageviews. If not, add it in your `<body>`-tag:
 
 <!-- prettier-ignore -->
 ```html
@@ -91,7 +91,7 @@ Events you send [from your server](/events/server-side) are stored exactly as yo
 
 ## Tracking over multiple pages
 
-Events and page views sent during one actual page load can be grouped with a page-load ID. On a SPA (Single Page Application), History API route changes do not reload the document, so consecutive virtual pages share the same page-load ID. On a website without SPA or History API navigation, a full navigation loads a new document and creates a new page-load ID. Nothing is stored on the visitor's device to continue the ID across page loads.
+Events and pageviews sent during one actual page load can be grouped with a page-load ID. On a SPA (Single Page Application), History API route changes do not reload the document, so consecutive virtual pages share the same page-load ID. On a website without SPA or History API navigation, a full navigation loads a new document and creates a new page-load ID. Nothing is stored on the visitor's device to continue the ID across page loads.
 
 The page-load ID was previously called a session ID. Its field is still named `session_id` in exports and APIs, and the [ignore metrics](/ignore-metrics) setting still uses `session`.
 

@@ -44,7 +44,7 @@ Custom settings should be specified like this: `customSettings: { collectDarkMod
 ### Framework plugin checklist
 
 - [ ] [All settings](#settings) below are changeable via the options object of the plugin
-- [ ] The plugin should collect page views without specifying any settings/options
+- [ ] The plugin should collect pageviews without specifying any settings/options
 - [ ] `enabled` setting should allow async function that returns true or false
 - [ ] Allow custom settings (key, value)
 - [ ] Embed script is added to the body of the page (with the changed settings)
@@ -138,9 +138,9 @@ For both System plugins and Framework plugins, the following settings need to be
 |:---|:---|:---|:---|:---:|:---|
 |custom domain|[Custom domain](https://docs.simpleanalytics.com/bypass-ad-blockers)|string|undefined|no|`simple.example.com`|
 |`data-mode`|[Change mode](https://docs.simpleanalytics.com/hash-mode)|string|undefined|no|`hash`|
-|`data-collect-dnt`|[Collect DoNotTrack visits](https://docs.simpleanalytics.com/dnt)|boolean|`false`|no|`true`|
+|`data-collect-dnt`|[Collect Do Not Track visits](https://docs.simpleanalytics.com/dnt)|boolean|`false`|no|`true`|
 |`data-ignore-pages`|[Ignore pages](https://docs.simpleanalytics.com/ignore-pages)|array|undefined|no|`/search/*,/account/*,/vouchers`|
-|`data-auto-collect` page views|[Auto collect](https://docs.simpleanalytics.com/trigger-custom-page-views#use-custom-collection-anyway)|boolean|`true`|no|`false`|
+|`data-auto-collect` pageviews|[Auto collect](https://docs.simpleanalytics.com/trigger-custom-page-views#use-custom-collection-anyway)|boolean|`true`|no|`false`|
 |`onload` callback|[Onload function](https://docs.simpleanalytics.com/trigger-custom-page-views#use-custom-collection-anyway), added as the native `onload` attribute (the script doesn't read `data-onload`)|string|undefined|no|`onloadCallback()`|
 |`data-hostname`|[Overwrite hostname](https://docs.simpleanalytics.com/overwrite-domain-name)|string|undefined|no|`otherdomain.com`|
 |`data-sa-global`|[Override global](https://docs.simpleanalytics.com/events#the-variable-sa_event-is-already-used)|string|`sa_event`|no|`ba_event`|

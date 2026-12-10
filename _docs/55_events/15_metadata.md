@@ -6,7 +6,7 @@ created_at: 2022-07-26
 last_modified_at: 2026-10-29
 ---
 
-To collect additional data on top of [our collected metrics](/metrics), you can append metadata. With this feature you can specify specific parameters and it will be included in our database with your datapoints (events or page views).
+To collect additional data on top of [our collected metrics](/metrics), you can append metadata. With this feature you can specify specific parameters and it will be included in our database with your data points (events or pageviews).
 
 <blockquote markdown="1">
 
@@ -41,15 +41,15 @@ In our [export UI](https://simpleanalytics.com/select-website/export), you can d
 
 ### Stats API
 
-You can [filter the Stats API by metadata](/api/stats#filter-by-metadata), for example to only get page views with a certain metadata value.
+You can [filter the Stats API by metadata](/api/stats#filter-by-metadata), for example to only get pageviews with a certain metadata value.
 
 ### Google Data Studio
 
-Our [Google Data Studio connector](/google-data-studio#metadata-fields) adds metadata of page views and events as dimensions.
+Our [Google Data Studio connector](/google-data-studio#metadata-fields) adds metadata of pageviews and events as dimensions.
 
 ## Collect
 
-This feature works for all datapoints; events and page views. To make it easy for you we created 3 ways to collect metadata:
+This feature works for all data points; events and pageviews. To make it easy for you we created 3 ways to collect metadata:
 
 1. Send metadata along with the `sa_event`-function
 2. Set metadata on the `window` object
@@ -61,7 +61,7 @@ When using multiple ways to add metadata, the objects will be merged into one. F
 
 ### 1. Send metadata along with the `sa_event`-function
 
-> This only works when you manually trigger an event. If you want to add metadata for page views or automated events, check the next two options. If you [send page views manually](/trigger-custom-page-views#use-custom-collection-anyway), you can pass metadata as the second argument: `sa_pageview("/pricing", { plan: "pro" })`.
+> This only works when you manually trigger an event. If you want to add metadata for pageviews or automated events, check the next two options. If you [send pageviews manually](/trigger-custom-page-views#use-custom-collection-anyway), you can pass metadata as the second argument: `sa_pageview("/pricing", { plan: "pro" })`.
 
 The most common way to send metadata is specifying it when you create an event:
 
@@ -81,7 +81,7 @@ An example of how to set metadata on the `window` object:
 </script>
 ```
 
-Our script appends this metadata to every event and page view. From script version 12, it reads `sa_metadata` every time it sends data, so you can also assign a new object later, for example after a route change in a single page app.
+Our script appends this metadata to every event and pageview. From script version 12, it reads `sa_metadata` every time it sends data, so you can also assign a new object later, for example after a route change in a single page app.
 
 Older versions read the object once, when the script loads. With those, define it before the script loads and update the properties of the same object instead of assigning a new object:
 
@@ -91,7 +91,7 @@ sa_metadata.theme_color = "blue";
 
 ### 3. Add metadata via a callback function
 
-You can specify the metadata callback function via `data-metadata-collector`. Let's say you want to add some data to events and page views. This is how you set up a `myAddMetadataFunction`-function:
+You can specify the metadata callback function via `data-metadata-collector`. Let's say you want to add some data to events and pageviews. This is how you set up a `myAddMetadataFunction`-function:
 
 ```html
 <script>
@@ -111,7 +111,7 @@ You can specify the metadata callback function via `data-metadata-collector`. Le
 ></script>
 ```
 
-The function you specify in `data-metadata-collector` receives an object with the metadata collected so far and a `type` value, which is either `pageview` or `event`. For page views, the object also contains `path`, the path of the page (for example, `/contact`). For events, it contains `event`, the name of the event. Make sure to always return an object.
+The function you specify in `data-metadata-collector` receives an object with the metadata collected so far and a `type` value, which is either `pageview` or `event`. For pageviews, the object also contains `path`, the path of the page (for example, `/contact`). For events, it contains `event`, the name of the event. Make sure to always return an object.
 
 ## Metadata keys
 

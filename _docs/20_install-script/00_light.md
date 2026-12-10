@@ -31,7 +31,7 @@ Obviously not all features are available in our light script. Here is a comparis
 
 | Feature                                                                      | `latest.js` | `light.js` |
 | :--------------------------------------------------------------------------- | :---------: | :--------: |
-| Page views                                                                   |      x      |     x      |
+| Pageviews                                                                    |      x      |     x      |
 | Referrer                                                                     |      x      |     x      |
 | UTM codes                                                                    |      x      |     x      |
 | [Strict UTMs](/strict-utms)                                                  |      x      |     x      |
@@ -47,7 +47,7 @@ Obviously not all features are available in our light script. Here is a comparis
 | Screen sizes                                                                 |      x      |            |
 | [Hash navigation](/hash-mode)                                                |      x      |            |
 | [SPA](/trigger-custom-page-views)                                            |      x      |            |
-| [Custom page views](/trigger-custom-page-views#use-custom-collection-anyway) |      x      |            |
+| [Custom pageviews](/trigger-custom-page-views#use-custom-collection-anyway)  |      x      |            |
 | [Ignore pages](/ignore-pages)                                                |      x      |            |
 | [Ignore metrics](/ignore-metrics)                                            |      x      |            |
 | [Allow URL parameters](/allow-params)                                        |      x      |            |

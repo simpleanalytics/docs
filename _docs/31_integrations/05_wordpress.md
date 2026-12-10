@@ -97,7 +97,7 @@ You find the settings of the plugin in your WordPress admin under **Settings** >
 - **Custom Domain**: the domain you set up to [bypass ad-blockers](/bypass-ad-blockers), for example `api.example.com`. Leave it empty to use our default domain.
 - **Collect Do Not Track**: also collect visitors that have [Do Not Track](/dnt) enabled.
 - **Hash mode**: turn this on if your website uses [hash navigation](/hash-mode). Most WordPress websites don't.
-- **Manually collect page views**: turns off automatic page views, so you can [send them yourself](/trigger-custom-page-views#use-custom-collection-anyway) with `sa_pageview`.
+- **Manually collect page views**: turns off automatic pageviews, so you can [send them yourself](/trigger-custom-page-views#use-custom-collection-anyway) with `sa_pageview`.
 - **Support no JavaScript mode**: adds our [`noscript` tag](/script#non-javascript-environments) to collect visitors without JavaScript.
 - **Onload Callback**: JavaScript to run when our script has loaded, for example `sa_event("my_event")`. Only users who are allowed to save unfiltered HTML can save this setting. On multisite, those are super admins. If you change the security keys (salts) of your WordPress site, save the callback again.
 - **Overwrite domain name**: the domain that is sent to Simple Analytics, useful for [multi-domain setups](/overwrite-domain-name).
@@ -118,7 +118,7 @@ Deactivating the plugin keeps your settings. Deleting the plugin removes them.
 
 Version 1.110 fixed a few settings that didn't work as intended before. Check these settings after you upgrade:
 
-- **Manually collect page views** now turns off automatic page views. If you turned it on but don't call `sa_pageview` yourself, turn it off to keep collecting page views.
+- **Manually collect page views** now turns off automatic pageviews. If you turned it on but don't call `sa_pageview` yourself, turn it off to keep collecting pageviews.
 - **Onload Callback** now runs your JavaScript. A callback saved in an earlier version stays inactive until you save the **Advanced** tab again.
 - **Use titles of page** is now respected when it's turned off, which is the default. Automated events then no longer use the `title` attribute of links as event name. Turn it on to keep using link titles.
 - **Use full URLs** now works when it's turned on. Event names for outbound links and downloads then include the full URL instead of only the hostname or file name.

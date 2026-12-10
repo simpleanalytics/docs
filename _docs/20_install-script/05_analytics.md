@@ -22,7 +22,7 @@ To use it:
 
 1. Import the `analytics` library and `@analytics/simple-analytics`
 2. Initialize the `analytics` library
-3. Page views get tracked automatically
+3. Pageviews get tracked automatically
 4. Include the non-javascript fallback in your `html`
 
 Example code:

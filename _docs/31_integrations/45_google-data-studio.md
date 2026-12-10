@@ -38,7 +38,7 @@ user's key can no longer retrieve data for it.
 5. Enter your website hostname without a protocol or path. Use `example.com`,
    not `https://example.com/about`.
 6. Choose the **Pageviews** or **Events** dataset.
-7. Choose the timezone used to group your data by hour, day, week, month, or
+7. Choose the time zone used to group your data by hour, day, week, month, or
    year.
 8. Click **Connect**, review the fields, and create your report.
 
@@ -109,7 +109,7 @@ The connector sends the following information to Simple Analytics over HTTPS:
 
 - Your API key.
 - The website hostname.
-- The selected dataset, date range, and timezone.
+- The selected dataset, date range, and time zone.
 - Requested fields, filters, sorting, and row limit.
 
 Simple Analytics returns only the requested aggregated analytics data to Google
@@ -139,8 +139,8 @@ API key has access to that website.
 
 ### The totals are different
 
-Use the same date range and timezone in Simple Analytics and Google Data Studio.
-Different timezones can move traffic into another hour or day.
+Use the same date range and time zone in Simple Analytics and Google Data Studio.
+Different time zones can move traffic into another hour or day.
 
 ### New metadata is missing
 

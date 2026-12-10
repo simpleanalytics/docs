@@ -36,7 +36,7 @@ Because we do not collect personal data, we can forward data to our customers ou
 
 ## AI chat
 
-The AI chat in the dashboard is opt-in. Before you ask your first question, we ask whether you agree that we send your analytics data to OpenAI, a provider outside the EU, to answer your questions. After you agree, we send the aggregated analytics data needed for the answer (such as page views, visitors, pages, referrers, and countries of your website) to OpenAI together with your question. This is aggregated data from your dashboard, not personal data of your visitors. If you don't use the AI chat, we don't send any of your analytics data to OpenAI.
+The AI chat in the dashboard is opt-in. Before you ask your first question, we ask whether you agree that we send your analytics data to OpenAI, a provider outside the EU, to answer your questions. After you agree, we send the aggregated analytics data needed for the answer (such as pageviews, visitors, pages, referrers, and countries of your website) to OpenAI together with your question. This is aggregated data from your dashboard, not personal data of your visitors. If you don't use the AI chat, we don't send any of your analytics data to OpenAI.
 
 ## Integrations and Portability
 

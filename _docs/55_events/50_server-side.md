@@ -34,9 +34,9 @@ For event tracking, structure your payload as follows:
 
 We store event names exactly as you send them. To match events collected with [our script](/events#valid-event-names), only use letters, numbers, and underscores.
 
-### Page view data structure
+### Pageview data structure {#page-view-data-structure}
 
-Page view data uses the same endpoint, structured like this:
+Pageview data uses the same endpoint, structured like this:
 
 ```json
 {
@@ -66,7 +66,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
 }' https://queue.simpleanalyticscdn.com/events
 ```
 
-### Testing page views
+### Testing pageviews {#testing-page-views}
 
 ```bash
 curl -X POST -H "Content-Type: application/json" -d '{
