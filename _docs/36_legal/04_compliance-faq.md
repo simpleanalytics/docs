@@ -9,7 +9,7 @@ Here is a list of our frequently asked questions with respect to privacy measure
 
 ### Does Simple Analytics collect personal data?
 
-**Simple Analytics does not collect personal data**. We do not use cookies or similar tracking technologies. We are also careful to avoid collecting any metrics that could be used for finger-printing and singling out a user (Recital 26 GDPR). None of the data we collect fall under the GDPR.
+**Simple Analytics does not collect personal data**. We do not use cookies or similar tracking technologies. We are also careful to avoid collecting any data that could be used for finger-printing and singling out a user (Recital 26 GDPR). None of the data we collect fall under the GDPR.
 
 ### What does Simple Analytics do with IP addresses?
 
@@ -19,11 +19,11 @@ Optionally, Simple Analytics can check IP addresses against a list of known bot 
 
 ### What is Simple Analytics’ role in the processing of the data?
 
-The notions of data controller and data processor are defined concerning personal data by the GDPR (see Articles 4(7) and (8) GDPR). We only collect anonymous metrics. Therefore, **we are neither data controllers nor data processors** concerning the data we collect and process for our customers.
+The notions of data controller and data processor are defined concerning personal data by the GDPR (see Articles 4(7) and (8) GDPR). We only collect anonymous data. Therefore, **we are neither data controllers nor data processors** concerning the data we collect and process for our customers.
 
 ### What are your legal bases for processing the data?
 
-The anonymized metrics collected by Simple Analytics are not personal data. They do not fall under the GDPR, and Articles 5(1)(a) and 6 do not apply to them. **No legal basis is needed to process anonymous data**.
+The anonymized data collected by Simple Analytics is not personal data. It does not fall under the GDPR, and Articles 5(1)(a) and 6 do not apply to it. **No legal basis is needed to process anonymous data**.
 
 ### What legal bases can I rely upon to process the data?
 

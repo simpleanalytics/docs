@@ -26,7 +26,7 @@ In the video below we give you a quick overview of the goals feature.
 
 It's a good but simple introduction, but if you want to make the most of your goals, be sure to check out the rest of this article. We've included some helpful tips and information on how to use the feature to its full potential.
 
-## Funnel
+## Add a step to a goal {#funnel}
 
 In our next video, we'll show you how to set up a new goal with a filter that targets pageviews from the home page. We'll also demonstrate how to add an additional step to the goal by filtering pageviews from the pricing page. This will give you a more comprehensive view of how your pricing page is performing.
 

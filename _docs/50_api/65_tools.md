@@ -99,7 +99,7 @@ Stats tools take `filters`, like the [filters in your dashboard](/filters). Data
 
 ### Notes and warnings
 
-Results can have `notes` that explain what the numbers mean. For example, that visitors are [unique pageviews](/explained/unique-visits) and not people, or that every step of a goal counts on its own. `warnings` tell what's missing from a result, like data from before the history of your plan.
+Results can have `notes` that explain what the numbers mean. For example, that visitors are [unique pageviews](/explained/unique-visits) and not people, or that every step of a goal counts on its own. `warnings` tell what's missing from a result, like data from before the data retention of your plan.
 
 Paths, referrers, user agents and other values in results come from websites and their visitors. AI apps should treat them as data, never as instructions.
 

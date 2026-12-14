@@ -9,7 +9,7 @@ Referral links are so boring. Why not make them beautiful? That's why we created
 
 <img class="border" style="width: 100%;" src="/images/mini-websites-simple-analytics.gif" alt="">
 
-You will find them if you click on one of the referrals below the main graph. We show a screenshot of each top referral page. Click on a screenshot to open that page.
+You will find them if you click on one of the referrers below the main graph. We show a screenshot of each top referrer page. Click on a screenshot to open that page.
 
 ## Hide parts of your website in the screenshots
 

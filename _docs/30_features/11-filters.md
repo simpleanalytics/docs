@@ -16,9 +16,9 @@ How can we make it easy to find that data about that specific page/referrer/UTM 
 
 ## Filter on values
 
-Click a value in a list of your dashboard, like a page, referrer, country, UTM code, browser or device, to only see the stats for it. Click more values in the same list to add them. You then see the data that matches any of them, like visitors from Germany or France.
+Click a value in a list of your dashboard, like a page, referrer, country, UTM code, browser or device, to only see the stats for it. Click more values in the same list to add them. You then see the data that matches any of them, like visits from Germany or France.
 
-Filters in different lists work together. With Germany and your pricing page selected, you see the visitors from Germany on your pricing page.
+Filters in different lists work together. With Germany and your pricing page selected, you see the pageviews from Germany on your pricing page.
 
 Visits without a referrer show as _(direct)_ in the **Referrals** list. Click on _(direct)_ to filter your dashboard on those visits.
 
@@ -46,7 +46,7 @@ Saved filters are yours: other members of your team don't see them. You save the
 
 Click a search engine or AI chat in the **Referrals** list, like Google, Bing or ChatGPT, to see its **Paid** and **Organic** visits. Paid visits landed on your website with an ad click ID in the URL, like `gclid` for Google Ads, `msclkid` for Microsoft Advertising and Microsoft Copilot, or `oppref` for ChatGPT ads. Organic visits came without one. Click **Paid** or **Organic** to filter your dashboard on those visits.
 
-We only collect the names of these URL parameters, not their values, and only with [version 12 of our script](/script/v12) or `latest.js`. That's why the split starts on October 29, 2026. Visits we can't tell apart count as organic, for example from before that date or collected with the [light script](/light).
+We only collect the names of these query parameters, not their values, and only with [version 12 of our script](/script/v12) or `latest.js`. That's why the split starts on October 29, 2026. Visits we can't tell apart count as organic, for example from before that date or collected with the [light script](/light).
 
 ChatGPT often opens links without a referrer. We count a visit without a referrer as a ChatGPT visit when its URL has `oppref`, `utm_source=chatgpt.com` or `utm_source=chatgpt`, and we count visits from the ChatGPT app for Android as ChatGPT visits too. Visits from before we started doing this stay where they were: under _(direct)_, or under `android-app` when they came from the Android app.
 

@@ -77,7 +77,7 @@ export default function RootLayout({ children }) {
 }
 ```
 
-You should then see visitor metrics in the [Simple Analytics dashboard](https://dashboard.simpleanalytics.com/).
+You should then see your pageviews and visits in the [Simple Analytics dashboard](https://dashboard.simpleanalytics.com/).
 
 ---
 

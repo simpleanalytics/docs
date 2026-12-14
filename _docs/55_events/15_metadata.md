@@ -6,7 +6,7 @@ created_at: 2022-07-26
 last_modified_at: 2026-10-29
 ---
 
-To collect additional data on top of [our collected metrics](/metrics), you can append metadata. With this feature you can specify specific parameters and it will be included in our database with your data points (events or pageviews).
+To collect additional data on top of [the data we collect](/metrics), you can append metadata. With this feature you can specify specific parameters and it will be included in our database with your data points (events or pageviews).
 
 <blockquote markdown="1">
 
