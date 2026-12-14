@@ -36,7 +36,7 @@ Obviously not all features are available in our light script. Here is a comparis
 | UTM codes                                                                    |      x      |     x      |
 | [Strict UTMs](/strict-utms)                                                  |      x      |     x      |
 | [Overwrite domain name](/overwrite-domain-name)                              |      x      |     x      |
-| [Uniques](/uniques)                                                          |      x      |    x \*    |
+| [Visits](/uniques)                                                           |      x      |    x \*    |
 | Bot detection                                                                |      x      |   x \*\*   |
 | Show warnings                                                                |      x      |     x      |
 | [Events](/events)                                                            |      x      |            |
@@ -50,12 +50,12 @@ Obviously not all features are available in our light script. Here is a comparis
 | [Custom pageviews](/trigger-custom-page-views#use-custom-collection-anyway)  |      x      |            |
 | [Ignore pages](/ignore-pages)                                                |      x      |            |
 | [Ignore metrics](/ignore-metrics)                                            |      x      |            |
-| [Allow URL parameters](/allow-params)                                        |      x      |            |
+| [Allow query parameters](/allow-params)                                      |      x      |            |
 | [Non-unique hostnames](/non-unique-hostnames)                                |      x      |            |
 | [Overwrite path](/overwrite-path)                                            |      x      |            |
 | [Collect DNT visits](/dnt)                                                   |      x      |            |
 
-\* `light.js` only uses the referrer to detect unique visits. It doesn't detect reloads and back or forward navigation, so those can count as unique visits.
+\* `light.js` only uses the referrer to detect the start of a visit. It doesn't detect reloads and back or forward navigation, so those can count as a new visit.
 
 \*\* In the browser, `light.js` only checks the user agent. The checks on our servers apply to both scripts.
 

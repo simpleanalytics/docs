@@ -37,7 +37,7 @@ export function App() {
 
 Most React component options map directly to Simple Analytics script settings. Boolean options are passed as `"true"` or `"false"`, and array options are joined with commas before they are added to the script.
 The script is injected once. Add these options when you render `<SimpleAnalytics />`; changing them after the script has loaded will not reconfigure the existing script.
-For example, you can collect visits from browsers with Do Not Track enabled, ignore a few metrics, and allow extra URL parameters:
+For example, you can collect visits from browsers with Do Not Track enabled, ignore a few metrics, and allow extra query parameters:
 
 {% raw %}
 ```tsx
@@ -63,9 +63,9 @@ For example, you can collect visits from browsers with Do Not Track enabled, ign
 | `mode`            | `data-mode`              | Sets the script mode. The script only supports `hash` ([hash mode](/hash-mode)). The package's TypeScript type currently only accepts `"dash"`, which has no effect.       |
 | `ignoreMetrics`   | `data-ignore-metrics`    | [Ignore metrics](/ignore-metrics) such as `referrer`, `utm`, `country`, `session`, `timeonpage`, `scrolled`, `useragent`, `screensize`, `viewportsize`, or `language`. |
 | `ignorePages`     | `data-ignore-pages`      | [Ignore pages](/ignore-pages), including wildcard paths like `/account/*`.                                                                                             |
-| `allowParams`     | `data-allow-params`      | [Allow extra URL parameters](/allow-params) to be collected.                                                                                                           |
-| `nonUniqueParams` | `data-non-unique-params` | Has no effect, because the script doesn't support this setting. To count visits from specific referrers as non-unique, add [our script](/script) with [`data-non-unique-hostnames`](/non-unique-hostnames) instead. |
-| `strictUtm`       | `data-strict-utm`        | Only collect URL parameters with the `utm_` prefix. See [strict UTMs](/strict-utms).                                                                                   |
+| `allowParams`     | `data-allow-params`      | [Allow extra query parameters](/allow-params) to be collected.                                                                                                         |
+| `nonUniqueParams` | `data-non-unique-params` | Has no effect, because the script doesn't support this setting. To stop specific referrers from starting a new visit, add [our script](/script) with [`data-non-unique-hostnames`](/non-unique-hostnames) instead. |
+| `strictUtm`       | `data-strict-utm`        | Only collect query parameters with the `utm_` prefix. See [strict UTMs](/strict-utms).                                                                                 |
 
 Note: `trackPageview` requires `<SimpleAnalytics />` to be present in your app.
 

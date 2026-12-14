@@ -35,7 +35,7 @@ You can find out more about our compliance [here](/compliance).
 
 **We do not collect any personal data**. We do not use cookies and never collect information that could be used to fingerprint a user. You do not need to tweak any settings to make our software privacy-friendly: **Simple Analytics is privacy-friendly by design**.
 
-Our minimal data collection still allows us to provide very valuable insights, including unique visitors, time on page, and the source of your traffic.
+Our minimal data collection still allows us to provide very valuable insights, including visits, time on page, and the source of your traffic.
 
 You can find more information about the data we collect [here](/data-collection).
 

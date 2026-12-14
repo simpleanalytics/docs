@@ -1,5 +1,5 @@
 ---
-title: Allow URL parameters
+title: Allow query parameters
 category: script-settings
 permalink: /allow-params
 created_at: 2022-07-26
@@ -29,4 +29,4 @@ If you want to capture `product-id` and `article-slug` from your website's URLs,
 
 From script version 12, parameter names in `data-allow-params` are case-insensitive, so `product-id` also allows `Product-ID`. In older versions they are case-sensitive.
 
-Read more on [how to use URL parameters](/how-to-use-url-parameters) on your website.
+Read more on [how to use query parameters](/how-to-use-url-parameters) on your website.

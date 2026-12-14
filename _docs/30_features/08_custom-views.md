@@ -5,7 +5,7 @@ permalink: /custom-views
 last_modified_at: 2026-10-17
 ---
 
-Custom views help you to have permanent filters on your dashboard, merge multiple domains into one dashboard, or give others access to a limited subset of the data.
+Custom views help you to have permanent filters on your dashboard, merge multiple websites into one dashboard, or give others access to a limited subset of the data.
 
 > You need a plan that includes custom views. See our [pricing page](https://www.simpleanalytics.com/pricing).
 

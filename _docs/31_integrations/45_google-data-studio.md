@@ -77,7 +77,7 @@ them as dimensions named `Meta: ...`.
 
 - Metadata discovery looks back up to 365 days.
 - The connector returns up to 100 safe text metadata dimensions.
-- URL-parameter metadata is excluded.
+- Query-parameter metadata is excluded.
 - Metadata supports exact, list, and not-equal filters. Contains filters are not
   supported.
 

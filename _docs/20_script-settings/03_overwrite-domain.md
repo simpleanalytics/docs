@@ -16,7 +16,7 @@ Make sure to include our `simpleanalyticscdn.com` script (note the **cdn** part)
 <script async data-hostname="" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 ```
 
-You see that we added an attribute (`data-hostname=""`) to the script tag. If you add your domain to it (e.g. `example.com`) it will look like this:
+You see that we added an attribute (`data-hostname=""`) to the script tag. If you add your hostname to it (e.g. `example.com`) it will look like this:
 
 <!-- prettier-ignore -->
 ```html
@@ -36,4 +36,4 @@ If you want to use our `<noscript>`-feature, you can add it like this:
 <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif?hostname=example.com" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 ```
 
-We don't recommend adding it, because it's mostly collecting data from robots.
+We don't recommend adding it, because it's mostly collecting data from bots.

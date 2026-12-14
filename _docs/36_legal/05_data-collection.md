@@ -10,13 +10,13 @@ redirect_from:
 
 Not collecting any information would be silly and unrealistic for an analytics tool. We collect information necessary to show you simple analytics, but unlike other analytics tools, we don’t collect more than is absolutely necessary. Here is a list of what we **do and don’t** collect from your visitors.
 
-With every pageview, we collect some metrics. We never track visitors, so the data below is never linked to one specific visitor.
+With every pageview, we collect some data. We never track visitors, so the data below is never linked to one specific visitor.
 
-You can limit the metrics we collect via our [ignore metrics](https://docs.simpleanalytics.com/ignore-metrics)\-feature.
+You can limit what we collect via our [ignore metrics](https://docs.simpleanalytics.com/ignore-metrics)\-feature.
 
-## Metrics we collect
+## What we collect {#metrics-we-collect}
 
-Here is a list of metrics we collect:
+Here is a list of the data we collect:
 
 ### URL of the page
 
@@ -39,7 +39,7 @@ To know where customers come from, we store the page’s referrer. This means th
 
 For example, https://simpleanalytics.com/?utm\_source=newsletter
 
-The part after the `?` is called [URL parameters](https://docs.simpleanalytics.com/how-to-use-url-parameters). We only keep the UTM codes (`utm_source`/`ref`, `utm_medium`, `utm_content`, `utm_campaign`, `utm_term`) and drop all other URL parameters, unless you [allow them](/allow-params). From script version 12, we also collect the names of the other parameters that have a value, but not their values, unless you [ignore `querykeys`](/ignore-metrics). The UTM codes are something that the customer adds to the URLs. By nature, these UTM codes don’t include personal data. They are generic terms like “newsletter\_may” or “twitter\_campaign\_2”. [Read more about UTM codes](/metrics#utm-codes-explained).
+The part after the `?` is called the [query parameters](https://docs.simpleanalytics.com/how-to-use-url-parameters). We only keep the UTM codes (`utm_source`/`ref`, `utm_medium`, `utm_content`, `utm_campaign`, `utm_term`) and drop all other query parameters, unless you [allow them](/allow-params). From script version 12, we also collect the names of the other parameters that have a value, but not their values, unless you [ignore `querykeys`](/ignore-metrics). The UTM codes are something that the customer adds to the URLs. By nature, these UTM codes don’t include personal data. They are generic terms like “newsletter\_may” or “twitter\_campaign\_2”. [Read more about UTM codes](/metrics#utm-codes-explained).
 
 ### Time zone
 
@@ -67,11 +67,11 @@ We never, ever collect or create an ID for a user, browser, or device.
 
 We collect scrolled percentage to know how far visitors scrolled (for example, 80%).
 
-### User-agent
+### User agent
 
 <p class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#65aed7"/></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#65aed7"/></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><path fill="#65aed7" fill-rule="evenodd" d="M12 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24Zm0-5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z" /></svg> Somewhat important</p>
 
-To know which type of device the visitor used, we store the user agent. This is a metric that is the same for many visitors. It shows the browser used, the operating system, and the type of device.
+To know which type of device the visitor used, we store the user agent. This value is the same for many visitors. It shows the browser used, the operating system, and the type of device.
 
 ### Device Dimensions
 
@@ -88,7 +88,7 @@ The language of the browser, for example, `en-US`.
 
 ## What we don't collect
 
-Here is a list of metrics that we **don't** collect:
+Here is a list of what we **don't** collect:
 
 ### Cookies
 
