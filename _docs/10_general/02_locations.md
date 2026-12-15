@@ -7,7 +7,7 @@ hidden: true
 excerpt: "We do everything to keep your data safe. Our servers are located in The Netherlands, and we don’t transfer data overseas."
 redirect_from:
   - /locations
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-15
 ---
 
 We do everything in our power to keep your data safe. We collect the bare minimum amount of data required to give you a broad picture of your website's visitors and even go a few steps further.
@@ -18,7 +18,7 @@ We never collect IP addresses or any form of personal data. Therefore, there is 
 
 ## Data Hosting Infrastructure
 
-The data we collect belongs to you. We only collect non-personal data and don't share the data with third parties or transfer it overseas. Your website data never leaves The Netherlands and, therefore, the EU.  Also, no other third-party vendors have access to any data outside the hosting company that owns the servers on which the data is stored. The only exception is the opt-in [AI chat](/data-security-and-ownership#ai-chat).
+The data we collect belongs to you. We only collect non-personal data and don't share the data with third parties or transfer it overseas. Your website data never leaves The Netherlands and, therefore, the EU.  Also, no other third-party vendors have access to any data outside the hosting company that owns the servers on which the data is stored. When you connect an app yourself, like an [AI app with MCP](/data-security-and-ownership#ai-apps), that app gets the stats you give it access to, wherever it runs.
 
 The data is hosted fully secured and encrypted in The Netherlands, [part of the EU](https://european-union.europa.eu/principles-countries-history/country-profiles/netherlands_en). [Worldstream](https://www.worldstream.com/) owns the servers, a Dutch company that adheres to EU law and GDPR policy. 
 

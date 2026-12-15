@@ -2,7 +2,7 @@
 title: Compliance FAQ
 category: legal
 permalink: /compliance-faq
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-15
 ---
 
 Here is a list of our frequently asked questions with respect to privacy measures and compliance: 
@@ -42,8 +42,6 @@ We disabled logging for our CDN in bunny.net and they replace IP-addresses with 
 ![Bunny.net logging settings](https://assets.simpleanalytics.com/docs/compliance/bunny-logging.png)
 
 Worldstream and bunny.net are **trusted, European, and GDPR-compliant providers with infrastructure located in the EU**. We don’t need to use European providers, as non-personal data can be transferred without limitations under the GDPR. We still choose to do so to ensure that the processing is as transparent and confidential as possible.
-
-For your analytics data, the only exception is the opt-in [AI chat](/data-security-and-ownership#ai-chat) in the dashboard. When you use it, we send the aggregated analytics data needed to answer your question to OpenAI, but only after you agree to this.
 
 ### Does Simple Analytics require a privacy notice or a privacy policy?
 

@@ -5,6 +5,8 @@ category: features
 permalink: /mcp
 created_at: 2026-11-08
 last_modified_at: 2026-11-14
+redirect_from:
+  - /ai-chat
 ---
 
 Connect Simple Analytics to Claude, ChatGPT, Claude Code, Codex or another AI app. Then ask about your stats and set up websites and events right from the chat. It works on every plan, including Free.
