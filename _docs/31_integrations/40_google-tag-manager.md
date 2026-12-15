@@ -27,7 +27,7 @@ If you prefer text instructions, follow this guide:
 1. Click "Add to workspace"
 1. Click "Add" in the popup
 1. Change some settings if needed
-   - [Custom domain](/bypass-ad-blockers) ([see extra instructions below](#custom-domain))
+   - [Custom domain](/custom-domain) ([see extra instructions below](#custom-domain))
    - [Collect DoNotTrack](/dnt)
    - [Events](/events)
 1. Click "Choose a trigger to make this tag fire..."

@@ -9,7 +9,7 @@ redirect_from:
 last_modified_at: 2022-04-14
 ---
 
-Simple Analytics allows you to embed a chart of your public website statistics on your website. In this chart we show you the visitors (<span id="visitors">...</span>) and pageviews (<span id="pageviews">...</span>) of simpleanalytics.com:
+Simple Analytics allows you to embed a chart of your public website statistics on your website. In this chart we show you the visits (<span id="visitors">...</span>) and pageviews (<span id="pageviews">...</span>) of simpleanalytics.com:
 
 <div
   id="chart-id"

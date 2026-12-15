@@ -35,4 +35,4 @@ We don't show visits from bots in your dashboard. You can still [download them](
 - The User-Agent contains `bot`, `spider`, `crawl`, or `agent`, or matches our list of known bots
 - Our script detects a browser that is controlled by automation software, like a headless browser
 - The viewport has exactly the same size as a landscape screen (this happens with automated browsers, but also with browsers in full screen mode), or matches sizes that are known to come from bots
-- The request comes from a known data center and you enabled [advanced robot blocking](/robot-blocking)
+- The request comes from a known data center and you enabled [advanced bot blocking](/bot-blocking)

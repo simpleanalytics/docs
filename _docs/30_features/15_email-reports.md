@@ -15,19 +15,19 @@ Monthly email reports are enabled by default for new websites. We also enabled t
 
 A report looks like your dashboard and shows:
 
-- **Visitors, pageviews and time on page** with the change compared to the previous week or month. These are the same numbers your dashboard shows for that period.
-- **A chart of visitors per day.** The dashed line shows the previous period.
-- **The top 5 referrals and pages** with their changes. A referral or page marked **new** had no visits in the previous period. Pages are left out when **Hide top pages** is on in your website settings.
+- **Visits, pageviews and time on page** with the change compared to the previous week or month. These are the same numbers your dashboard shows for that period.
+- **A chart of visits per day.** The dashed line shows the previous period.
+- **The top 5 referrers and pages** with their changes. A referrer or page marked **new** had no visits in the previous period. Pages are left out when **Hide top pages** is on in your website settings.
 
-Click the website name, the chart or **Open dashboard** to see the same period in your dashboard. Click a referral or page to see the dashboard filtered on it.
+Click the website name, the chart or **Open dashboard** to see the same period in your dashboard. Click a referrer or page to see the dashboard filtered on it.
 
-A weekly report covers Monday to Sunday and a monthly report the whole month, in the time zone of your website. We leave out websites without visitors in that period, so you don't get empty reports.
+A weekly report covers Monday to Sunday and a monthly report the whole month, in the time zone of your website. We leave out websites without visits in that period, so you don't get empty reports.
 
 Some reports end with a short list of what we built that week or month. You can't reply to a report, so email [support@simpleanalytics.com](mailto:support@simpleanalytics.com) with questions or ideas.
 
 ## Several websites in one email
 
-When you get reports for more than one website, they arrive in one email, with the websites with the most visitors first. Up to 3 websites get the full report from above. With more websites, each website gets one row with its visitors, pageviews and time on page:
+When you get reports for more than one website, they arrive in one email, with the websites with the most visits first. Up to 3 websites get the full report from above. With more websites, each website gets one row with its visits, pageviews and time on page:
 
 <img class="border" style="width: 640px; max-width: 100%;" src="../../images/email-report-combined.png" alt="A weekly email report for 8 websites with one row of visitors, pageviews and time on page per website">
 

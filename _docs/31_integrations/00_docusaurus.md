@@ -28,7 +28,7 @@ plugins: [
 
 ## Custom domain
 
-The property `domain` lets you specify [your custom domain](https://docs.simpleanalytics.com/bypass-ad-blockers).
+The property `domain` lets you specify [your custom domain](https://docs.simpleanalytics.com/custom-domain).
 
 Example:
 

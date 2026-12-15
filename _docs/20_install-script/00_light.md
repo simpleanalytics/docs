@@ -36,7 +36,7 @@ Obviously not all features are available in our light script. Here is a comparis
 | UTM codes                                                                    |      x      |     x      |
 | [Strict UTMs](/strict-utms)                                                  |      x      |     x      |
 | [Overwrite domain name](/overwrite-domain-name)                              |      x      |     x      |
-| [Visits](/uniques)                                                           |      x      |    x \*    |
+| [Visits](/explained/visits-and-entrances)                                    |      x      |    x \*    |
 | Bot detection                                                                |      x      |   x \*\*   |
 | Show warnings                                                                |      x      |     x      |
 | [Events](/events)                                                            |      x      |            |
@@ -46,8 +46,8 @@ Obviously not all features are available in our light script. Here is a comparis
 | Scroll depth                                                                 |      x      |            |
 | Screen sizes                                                                 |      x      |            |
 | [Hash navigation](/hash-mode)                                                |      x      |            |
-| [SPA](/trigger-custom-page-views)                                            |      x      |            |
-| [Custom pageviews](/trigger-custom-page-views#use-custom-collection-anyway)  |      x      |            |
+| [SPA](/trigger-custom-pageviews)                                             |      x      |            |
+| [Custom pageviews](/trigger-custom-pageviews#use-custom-collection-anyway)   |      x      |            |
 | [Ignore pages](/ignore-pages)                                                |      x      |            |
 | [Ignore metrics](/ignore-metrics)                                            |      x      |            |
 | [Allow query parameters](/allow-params)                                      |      x      |            |

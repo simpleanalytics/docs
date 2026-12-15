@@ -33,8 +33,8 @@ When using the API, it's recommended [to generate the export URL](/api/helpers#g
 | path                | string  | The path of the pageview                                                                                                                                   |
 | query               | string  | The query parameters of the URL                                                                                                                            |
 | path_and_query      | string  | The path followed by the query parameters                                                                                                                  |
-| is_unique           | boolean | Is this pageview unique                                                                                                                                    |
-| is_robot            | boolean | Is pageview visited by a robot or crawler                                                                                                                  |
+| is_unique           | boolean | Is this pageview an entrance (does it start a visit)                                                                                                       |
+| is_robot            | boolean | Is the pageview from a bot                                                                                                                                 |
 | document_referrer   | string  | The [JavaScript `document.referrer`](https://developer.mozilla.org/en-US/docs/Web/API/Document/referrer) of the page                                       |
 | referrer_hostname   | string  | The hostname of the referrer (normalized)                                                                                                                  |
 | referrer_path       | string  | The path of the referrer                                                                                                                                   |
@@ -105,7 +105,7 @@ In short: apply an `Api-Key`-header where the key starts with `sa_api_key_...`. 
 | `fields`   | A comma separated list of [fields](#selecting-fields) to export. Always specify it: without it, you get a legacy set of fields, and `type=all` returns an error                                                                                                    |
 | `type`     | `pageviews` (default), `events`, or `all` for pageviews and events                                                                                                 |
 | `format`   | `csv` (default), `csv-excel`, `tsv`, `json`, `ndjson`, `parquet`, or `avro` (see [formats](#formats))                                                              |
-| `robots`   | Set to `true` to include data points from robots (defaults to `false`)                                                                                             |
+| `robots`   | Set to `true` to include data points from bots (defaults to `false`)                                                                                               |
 | `version`  | The version of the API (the latest version is `{{ site.api_version }}`). Without a version, the deprecated fields are available                                    |
 
 ### Formats

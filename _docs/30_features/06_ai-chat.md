@@ -11,7 +11,7 @@ With AI chat you can ask questions about your analytics in plain English. Click 
 
 ## What you can ask
 
-- Insights about your traffic, for example _"Summarize my traffic from last month"_ or _"Were there any spikes in traffic sources or referrals last month?"_
+- Insights about your traffic, for example _"Summarize my traffic from last month"_ or _"Were there any spikes in traffic sources or referrers last month?"_
 - Comparisons between periods, for example _"Compare my visitors this week to last week"_.
 - Charts, for example _"Give a doughnut chart with device types"_. You get one chart per answer. Ask a follow-up question for another chart.
 - Questions about how to use Simple Analytics.

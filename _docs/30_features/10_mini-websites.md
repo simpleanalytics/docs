@@ -5,7 +5,7 @@ permalink: /mini-websites
 last_modified_at: 2026-10-17
 ---
 
-Referral links are so boring. Why not make them beautiful? That's why we created mini websites. Screenshots of the websites but then very mini!
+Referrer links are so boring. Why not make them beautiful? That's why we created mini websites. Screenshots of the websites but then very mini!
 
 <img class="border" style="width: 100%;" src="/images/mini-websites-simple-analytics.gif" alt="">
 

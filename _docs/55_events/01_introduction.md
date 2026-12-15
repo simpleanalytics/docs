@@ -46,7 +46,7 @@ The next part is probably already on your page for collecting pageviews. If not,
 
 If you **can't** add it to your `<body>` tag, place it in the `<head>` of the page.
 
-If you use our [custom domain feature](/bypass-ad-blockers), make sure to replace `scripts.simpleanalyticscdn.com` with your custom domain.
+If you use our [custom domain feature](/custom-domain), make sure to replace `scripts.simpleanalyticscdn.com` with your custom domain.
 
 ## `sa_event`-function
 
@@ -139,4 +139,4 @@ If the `sa_event` variable is already in use you can change it with the `data-na
 <script async data-namespace="ba" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 ```
 
-The namespace also changes other variables. For example, `sa_metadata` becomes `ba_metadata` and `sa_loaded` becomes `ba_loaded`. From script version 12, the [`sa_pageview`](/trigger-custom-page-views#use-custom-collection-anyway) function becomes `ba_pageview` too. Older versions keep `sa_pageview`. If you use [automated events](/automated-events), add `data-sa-global="ba_event"` to the automated events script.
+The namespace also changes other variables. For example, `sa_metadata` becomes `ba_metadata` and `sa_loaded` becomes `ba_loaded`. From script version 12, the [`sa_pageview`](/trigger-custom-pageviews#use-custom-collection-anyway) function becomes `ba_pageview` too. Older versions keep `sa_pageview`. If you use [automated events](/automated-events), add `data-sa-global="ba_event"` to the automated events script.

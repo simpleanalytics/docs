@@ -39,7 +39,7 @@ To know where customers come from, we store the page’s referrer. This means th
 
 For example, https://simpleanalytics.com/?utm\_source=newsletter
 
-The part after the `?` is called the [query parameters](https://docs.simpleanalytics.com/how-to-use-url-parameters). We only keep the UTM codes (`utm_source`/`ref`, `utm_medium`, `utm_content`, `utm_campaign`, `utm_term`) and drop all other query parameters, unless you [allow them](/allow-params). From script version 12, we also collect the names of the other parameters that have a value, but not their values, unless you [ignore `querykeys`](/ignore-metrics). The UTM codes are something that the customer adds to the URLs. By nature, these UTM codes don’t include personal data. They are generic terms like “newsletter\_may” or “twitter\_campaign\_2”. [Read more about UTM codes](/metrics#utm-codes-explained).
+The part after the `?` is called the [query parameters](https://docs.simpleanalytics.com/how-to-use-query-parameters). We only keep the UTM codes (`utm_source`/`ref`, `utm_medium`, `utm_content`, `utm_campaign`, `utm_term`) and drop all other query parameters, unless you [allow them](/allow-params). From script version 12, we also collect the names of the other parameters that have a value, but not their values, unless you [ignore `querykeys`](/ignore-metrics). The UTM codes are something that the customer adds to the URLs. By nature, these UTM codes don’t include personal data. They are generic terms like “newsletter\_may” or “twitter\_campaign\_2”. [Read more about UTM codes](/metrics#utm-codes-explained).
 
 ### Time zone
 
@@ -61,11 +61,11 @@ These IDs are not linked to a person or personal data and are not stored on the 
 
 We never, ever collect or create an ID for a user, browser, or device. 
 
-### Scrolled percentage
+### Scroll depth {#scrolled-percentage}
 
 <p class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#65aed7"/></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#65aed7"/></svg> <svg xmlns="http://www.w3.org/2000/svg" width="16px" viewBox="0 0 24 24"><path fill="#65aed7" fill-rule="evenodd" d="M12 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24Zm0-5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z" /></svg> Somewhat important</p>
 
-We collect scrolled percentage to know how far visitors scrolled (for example, 80%).
+We collect the scroll depth to know how far visitors scrolled (for example, 80%).
 
 ### User agent
 

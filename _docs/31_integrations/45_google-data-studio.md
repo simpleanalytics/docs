@@ -56,7 +56,7 @@ The Pageviews dataset includes:
 - Path and referrer hostname.
 - Country, device, browser, and operating system.
 - UTM source, medium, and campaign.
-- Pageviews and unique visitors.
+- Pageviews and visits.
 - Average visit duration and scroll depth.
 
 ### Events
@@ -65,7 +65,7 @@ The Events dataset includes:
 
 - Date by hour, day, week, month, or year.
 - Event name.
-- Events and unique visitors.
+- Events and visits.
 
 Google Data Studio sends the selected date range with every query. A date range
 is therefore required for charts using this connector.
