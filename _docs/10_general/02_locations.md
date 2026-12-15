@@ -18,7 +18,7 @@ We never collect IP addresses or any form of personal data. Therefore, there is 
 
 ## Data Hosting Infrastructure
 
-The data we collect belongs to you. We only collect non-personal data and don't share the data with third parties or transfer it overseas. Your website data never leaves The Netherlands and, therefore, the EU.  Also, no other third-party vendors have access to any data outside the hosting company that owns the servers on which the data is stored.
+The data we collect belongs to you. We only collect non-personal data and don't share the data with third parties or transfer it overseas. Your website data never leaves The Netherlands and, therefore, the EU.  Also, no other third-party vendors have access to any data outside the hosting company that owns the servers on which the data is stored. When you connect an app yourself, like an [AI app with MCP](/data-security-and-ownership#ai-apps), that app gets the stats you give it access to, wherever it runs.
 
 The data is hosted fully secured and encrypted in The Netherlands, [part of the EU](https://european-union.europa.eu/principles-countries-history/country-profiles/netherlands_en). [Worldstream](https://www.worldstream.com/) owns the servers, a Dutch company that adheres to EU law and GDPR policy. 
 

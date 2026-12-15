@@ -14,7 +14,7 @@ We do everything in our power to keep your data safe. We collect the bare minimu
 
 ## Data Hosting Infrastructure
 
-The data we collect belongs to you. We only collect non-personal data and don’t share the data with third parties or transfer it overseas. Your website data never leaves the Netherlands and, therefore, the EU. Also, no service providers receive any data except for our hosting provider- who is under binding obligations of confidentiality.
+The data we collect belongs to you. We only collect non-personal data and don’t share the data with third parties or transfer it overseas. Your website data never leaves the Netherlands and, therefore, the EU. Also, no service providers receive any data except for our hosting provider- who is under binding obligations of confidentiality. When you connect an app yourself, like an [AI app with MCP](#ai-apps), that app gets the stats you give it access to, wherever it runs.
 
 The data is hosted fully secured and encrypted in The Netherlands, [part of the EU](https://european-union.europa.eu/principles-countries-history/eu-countries/netherlands_en). [Worldstream](https://www.worldstream.com/) owns the servers, a Dutch company that adheres to EU law and GDPR policy.
 
@@ -30,7 +30,7 @@ In order to provide its service, Simple Analytics will retain your data in line 
 
 ## No data transfers
 
-We provide our service **without transferring data** outside the European Union. We rely on trusted, GDPR-compliant European data processors with data centers in the EU.
+We provide our service **without transferring data** outside the European Union, unless you connect an app that runs elsewhere, like an [AI app](#ai-apps). We rely on trusted, GDPR-compliant European data processors with data centers in the EU.
 
 Because we do not collect personal data, we can forward data to our customers outside the EU with no compliance burden. This allows you to use Simple Analytics anywhere in the world without worrying about data transfers.
 
