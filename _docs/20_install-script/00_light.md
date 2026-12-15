@@ -51,7 +51,7 @@ Obviously not all features are available in our light script. Here is a comparis
 | [Ignore pages](/ignore-pages)                                                |      x      |            |
 | [Ignore metrics](/ignore-metrics)                                            |      x      |            |
 | [Allow query parameters](/allow-params)                                      |      x      |            |
-| [Non-unique hostnames](/non-unique-hostnames)                                |      x      |            |
+| [Unwanted referrers](/unwanted-referrers)                                    |      x      |            |
 | [Overwrite path](/overwrite-path)                                            |      x      |            |
 | [Collect DNT visits](/dnt)                                                   |      x      |            |
 

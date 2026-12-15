@@ -40,7 +40,7 @@ We use the [referrer](https://en.wikipedia.org/wiki/HTTP_referer) to determine w
 - The referrer's hostname matches your website's hostname (internal navigation), except right after a Cloudflare challenge (see below)
 - The user navigates using browser history (back/forward buttons)
 - The user reloads the page
-- The referrer's hostname is in your [non-unique hostnames](/non-unique-hostnames) list, for example a payment provider
+- The referrer's hostname is in your list of [unwanted referrers](/unwanted-referrers), for example a payment provider
 
 For example, if someone visits `randomwebsite.com` and clicks a link to `yourwebsite.com`, the referrer (`randomwebsite.com`) is different from your site, so this pageview is an entrance and starts a visit.
 

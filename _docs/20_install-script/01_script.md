@@ -114,7 +114,7 @@ For `pathOverwriter` and `metadataCollector`, use the name of a function on `win
 [5]: /ignore-pages
 [6]: /ignore-metrics
 [7]: /allow-params
-[8]: /non-unique-hostnames
+[8]: /unwanted-referrers
 [9]: /strict-utms
 [10]: /events#the-variable-sa_event-is-already-used
 [11]: /overwrite-path
