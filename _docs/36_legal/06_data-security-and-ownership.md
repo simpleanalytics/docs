@@ -3,7 +3,7 @@ title: Data Security and Ownership
 menu: Data Security and Ownership
 category: legal
 permalink: /data-security-and-ownership
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-15
 redirect_from:
   - /how-we-protect-your-data
 ---
@@ -14,7 +14,7 @@ We do everything in our power to keep your data safe. We collect the bare minimu
 
 ## Data Hosting Infrastructure
 
-The data we collect belongs to you. We only collect non-personal data and don’t share the data with third parties or transfer it overseas. Your website data never leaves the Netherlands and, therefore, the EU. Also, no service providers receive any data except for our hosting provider- who is under binding obligations of confidentiality. The only exception is the opt-in [AI chat](#ai-chat).
+The data we collect belongs to you. We only collect non-personal data and don’t share the data with third parties or transfer it overseas. Your website data never leaves the Netherlands and, therefore, the EU. Also, no service providers receive any data except for our hosting provider- who is under binding obligations of confidentiality.
 
 The data is hosted fully secured and encrypted in The Netherlands, [part of the EU](https://european-union.europa.eu/principles-countries-history/eu-countries/netherlands_en). [Worldstream](https://www.worldstream.com/) owns the servers, a Dutch company that adheres to EU law and GDPR policy.
 
@@ -30,13 +30,13 @@ In order to provide its service, Simple Analytics will retain your data in line 
 
 ## No data transfers
 
-We provide our service **without transferring data** outside the European Union, except for the opt-in [AI chat](#ai-chat). We rely on trusted, GDPR-compliant European data processors with data centers in the EU.
+We provide our service **without transferring data** outside the European Union. We rely on trusted, GDPR-compliant European data processors with data centers in the EU.
 
 Because we do not collect personal data, we can forward data to our customers outside the EU with no compliance burden. This allows you to use Simple Analytics anywhere in the world without worrying about data transfers.
 
-## AI chat
+## AI apps
 
-The AI chat in the dashboard is opt-in. Before you ask your first question, we ask whether you agree that we send your analytics data to OpenAI, a provider outside the EU, to answer your questions. After you agree, we send the aggregated analytics data needed for the answer (such as pageviews, visitors, pages, referrers, and countries of your website) to OpenAI together with your question. This is aggregated data from your dashboard, not personal data of your visitors. If you don't use the AI chat, we don't send any of your analytics data to OpenAI.
+We don't send your analytics data to AI providers. When you connect an AI app like Claude or ChatGPT with [MCP](/mcp), that app gets the stats it asks for, with the access you approve. The provider of the app handles those stats under its own terms.
 
 ## Integrations and Portability
 
