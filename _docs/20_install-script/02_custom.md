@@ -1,7 +1,9 @@
 ---
 title: Trigger custom pageviews
 category: install-script
-permalink: /trigger-custom-page-views
+permalink: /trigger-custom-pageviews
+redirect_from:
+  - /trigger-custom-page-views
 last_modified_at: 2026-10-29
 ---
 

@@ -36,7 +36,7 @@ import auth from "lib/auth";
 app.use(SimpleAnalytics, { skip: auth.isAdminPromise });
 ```
 
-You can also optionally specify a custom domain to bypass ad blockers. Read more about this in [our documentation](https://docs.simpleanalytics.com/bypass-ad-blockers).
+You can also optionally specify a custom domain to bypass ad blockers. Read more about this in [our documentation](https://docs.simpleanalytics.com/custom-domain).
 
 ```js
 app.use(SimpleAnalytics, { domain: "api.example.com" });

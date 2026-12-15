@@ -39,7 +39,7 @@ Our way of counting visits is quite unique itself. Most services use cookies or 
 
 We detect the start of a visit based on the hostname of the _referrer_ of the page. When a user comes from one domain to another, their browser shares the previous domain with the next. If the current page's domain is the same as the one in the _referrer_, we know the pageview belongs to a visit that already started. The pageview that starts a visit is called an entrance.
 
-[Read more](/uniques) on how we count visits.
+[Read more](/explained/visits-and-entrances) on how we count visits.
 
 ### Timestamps
 
@@ -131,7 +131,7 @@ None of these IDs are linked to a person or personal data, and none are stored o
 
 > We **partially collect** and **partially store** URLs
 
-Too much information in the URL can be confusing and can make your stats messy. We only collect and store the first part of the URL. If an URL looks like this `https://example.com/index.html?search=keyword#top` we will only store `https://example.com/index.html`, also known as the protocol (`https`), hostname (`example.com`), and pathname (`/index.html`). From script version 12, we also collect the names of query parameters that have a value, like `search`. We don't collect their values, except for [UTM codes](#utm-parameters) and [allowed parameters](/allow-params). Read more on [using query parameters](/how-to-use-url-parameters).
+Too much information in the URL can be confusing and can make your stats messy. We only collect and store the first part of the URL. If an URL looks like this `https://example.com/index.html?search=keyword#top` we will only store `https://example.com/index.html`, also known as the protocol (`https`), hostname (`example.com`), and pathname (`/index.html`). From script version 12, we also collect the names of query parameters that have a value, like `search`. We don't collect their values, except for [UTM codes](#utm-parameters) and [allowed parameters](/allow-params). Read more on [using query parameters](/how-to-use-query-parameters).
 
 ### Referrers
 
@@ -163,7 +163,7 @@ We track these UTM codes:
 - `utm_content` (e.g.: `sidebar`)
 - `utm_term` (e.g.: `shoes`, don't use it for personal data like search terms that visitors typed themselves)
 
-Website owners can add a query parameter to links to their website, like `ref=...`, `source=...` or `utm_source=...`. These are all saved as the `utm_source`. Read more on [using query parameters](/how-to-use-url-parameters).
+Website owners can add a query parameter to links to their website, like `ref=...`, `source=...` or `utm_source=...`. These are all saved as the `utm_source`. Read more on [using query parameters](/how-to-use-query-parameters).
 
 <blockquote class="note">
   <p>Added: July 20, 2020. We now store all UTM-parameters and not just the <code>utm_source</code>. UTM-parameters are not privacy invasive as they are being used for groups of visitors and not for individuals.</p>
@@ -187,7 +187,7 @@ Collecting the dimensions of a user's browser window (`innerWidth` and `innerHei
 
 When a visitor is on a page we collect the amount of seconds a page is viewed. If the page is hidden, we don't count those seconds. [Read this page](/explained/time-on-page) to learn more about how we measure time on page.
 
-### Scrolled percentage
+### Scroll depth {#scrolled-percentage}
 
 > We **do collect and store** how far a visitor scrolls on the page
 

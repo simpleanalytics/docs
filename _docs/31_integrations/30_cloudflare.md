@@ -13,6 +13,6 @@ To use Simple Analytics on a website that runs behind Cloudflare, add our script
 
 If you used our Cloudflare App, Cloudflare removed it from your website after August 31, 2024, and Simple Analytics stopped collecting visits through it. Add the script to collect visits again.
 
-Do you want to use a [custom domain](/bypass-ad-blockers) and manage your DNS in Cloudflare? Set the DNS record to **DNS only** (the gray cloud).
+Do you want to use a [custom domain](/custom-domain) and manage your DNS in Cloudflare? Set the DNS record to **DNS only** (the gray cloud).
 
 If you encounter issues, don't hesitate to contact us via [our support channels](https://simpleanalytics.com/contact).

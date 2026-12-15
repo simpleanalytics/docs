@@ -20,7 +20,7 @@ Click a value in a list of your dashboard, like a page, referrer, country, UTM c
 
 Filters in different lists work together. With Germany and your pricing page selected, you see the pageviews from Germany on your pricing page.
 
-Visits without a referrer show as _(direct)_ in the **Referrals** list. Click on _(direct)_ to filter your dashboard on those visits.
+Visits without a referrer show as _(direct)_ in the **Referrers** list. Click on _(direct)_ to filter your dashboard on those visits.
 
 ## Change your filters
 
@@ -44,7 +44,7 @@ Saved filters are yours: other members of your team don't see them. You save the
 
 ## Paid and organic visits
 
-Click a search engine or AI chat in the **Referrals** list, like Google, Bing or ChatGPT, to see its **Paid** and **Organic** visits. Paid visits landed on your website with an ad click ID in the URL, like `gclid` for Google Ads, `msclkid` for Microsoft Advertising and Microsoft Copilot, or `oppref` for ChatGPT ads. Organic visits came without one. Click **Paid** or **Organic** to filter your dashboard on those visits.
+Click a search engine or AI chat in the **Referrers** list, like Google, Bing or ChatGPT, to see its **Paid** and **Organic** visits. Paid visits landed on your website with an ad click ID in the URL, like `gclid` for Google Ads, `msclkid` for Microsoft Advertising and Microsoft Copilot, or `oppref` for ChatGPT ads. Organic visits came without one. Click **Paid** or **Organic** to filter your dashboard on those visits.
 
 We only collect the names of these query parameters, not their values, and only with [version 12 of our script](/script/v12) or `latest.js`. That's why the split starts on October 29, 2026. Visits we can't tell apart count as organic, for example from before that date or collected with the [light script](/light).
 

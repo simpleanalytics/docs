@@ -61,7 +61,7 @@ When using multiple ways to add metadata, the objects will be merged into one. F
 
 ### 1. Send metadata along with the `sa_event`-function
 
-> This only works when you manually trigger an event. If you want to add metadata for pageviews or automated events, check the next two options. If you [send pageviews manually](/trigger-custom-page-views#use-custom-collection-anyway), you can pass metadata as the second argument: `sa_pageview("/pricing", { plan: "pro" })`.
+> This only works when you manually trigger an event. If you want to add metadata for pageviews or automated events, check the next two options. If you [send pageviews manually](/trigger-custom-pageviews#use-custom-collection-anyway), you can pass metadata as the second argument: `sa_pageview("/pricing", { plan: "pro" })`.
 
 The most common way to send metadata is specifying it when you create an event:
 

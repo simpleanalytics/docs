@@ -115,6 +115,6 @@ Expand your data submission with additional fields:
 }
 ```
 
-- `unique` defaults to `true` when you don't send it. Read more about [how we count visits](/explained/unique-visits).
+- `unique` defaults to `true` when you don't send it. Read more about [how we count visits](/explained/visits-and-entrances).
 - `timestamp` is optional and defaults to the time we receive the request. It must be an ISO 8601 date in UTC, like `2026-10-17T12:00:00.000Z` or `2026-10-17T12:00:00Z`.
 - We derive the country from `timezone`.

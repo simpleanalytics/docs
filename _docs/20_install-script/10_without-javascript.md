@@ -19,7 +19,7 @@ To collect pageviews with our pixel you can add parameters to the URL of the ima
 />
 ```
 
-In the example above we send a time zone and unique boolean with the pixel.
+In the example above we send a time zone and whether the pageview starts a visit (`unique`) with the pixel.
 
 By default it will take the referrer of the pixel. This is the URL for the page the pixel is displayed on. It is **not** the referrer of the page, that is inaccessible from the pixel.
 

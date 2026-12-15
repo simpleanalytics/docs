@@ -56,7 +56,7 @@ For example, you can collect visits from browsers with Do Not Track enabled, ign
 
 | Prop              | Script setting           | Description                                                                                                                                                            |
 | ----------------- | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `domain`          | Script source            | Load the script from a [custom domain](/bypass-ad-blockers), for example `stats.example.com`.                                                                          |
+| `domain`          | Script source            | Load the script from a [custom domain](/custom-domain), for example `stats.example.com`.                                                                               |
 | `autoCollect`     | `data-auto-collect`      | Automatically collect pageviews. Set this to `false` if you want to send pageviews manually.                                                                           |
 | `collectDnt`      | `data-collect-dnt`       | Also collect visits from browsers with [Do Not Track](/dnt) enabled.                                                                                                   |
 | `hostname`        | `data-hostname`          | [Overwrite the hostname](/overwrite-domain-name) used in your Simple Analytics dashboard.                                                                              |

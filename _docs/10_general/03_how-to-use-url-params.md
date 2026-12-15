@@ -2,7 +2,9 @@
 title: How to use query parameters
 menu: How to use query parameters
 category: general
-permalink: /how-to-use-url-parameters
+permalink: /how-to-use-query-parameters
+redirect_from:
+  - /how-to-use-url-parameters
 excerpt: "You can add query parameters to see where your customers are coming from."
 last_modified_at: 2026-10-29
 ---
@@ -37,7 +39,7 @@ We support the following codes:
 
 Don't put personal data in UTM codes, like search terms that visitors typed themselves.
 
-The UTM codes will show up on the dashboard in the "Referrals" dropdown menu:
+The UTM codes will show up on the dashboard in the "Referrers" dropdown menu:
 
 <img class="border" style="width: 583px" src="https://assets.simpleanalytics.com/docs/dashboard/utm-dropdown.png" />
 
