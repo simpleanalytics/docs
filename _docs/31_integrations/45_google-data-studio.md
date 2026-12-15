@@ -56,7 +56,7 @@ The Pageviews dataset includes:
 - Path and referrer hostname.
 - Country, device, browser, and operating system.
 - UTM source, medium, and campaign.
-- Pageviews and unique visitors.
+- Pageviews and visits.
 - Average visit duration and scroll depth.
 
 ### Events
@@ -65,7 +65,7 @@ The Events dataset includes:
 
 - Date by hour, day, week, month, or year.
 - Event name.
-- Events and unique visitors.
+- Events and visits.
 
 Google Data Studio sends the selected date range with every query. A date range
 is therefore required for charts using this connector.
@@ -77,7 +77,7 @@ them as dimensions named `Meta: ...`.
 
 - Metadata discovery looks back up to 365 days.
 - The connector returns up to 100 safe text metadata dimensions.
-- URL-parameter metadata is excluded.
+- Query-parameter metadata is excluded.
 - Metadata supports exact, list, and not-equal filters. Contains filters are not
   supported.
 

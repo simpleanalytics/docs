@@ -26,7 +26,7 @@ In the video below we give you a quick overview of the goals feature.
 
 It's a good but simple introduction, but if you want to make the most of your goals, be sure to check out the rest of this article. We've included some helpful tips and information on how to use the feature to its full potential.
 
-## Funnel
+## Add a step to a goal {#funnel}
 
 In our next video, we'll show you how to set up a new goal with a filter that targets pageviews from the home page. We'll also demonstrate how to add an additional step to the goal by filtering pageviews from the pricing page. This will give you a more comprehensive view of how your pricing page is performing.
 
@@ -47,14 +47,14 @@ Go to [your dashboard](https://simpleanalytics.com/select-website), click on **G
 |---------------------|----------|-------------|
 | Date & time         | date     | The date of the data point |
 | Path                | string   | The path of the data point |
-| Is unique           | boolean  | Is this pageview unique  |
+| Entrance            | boolean  | Does this pageview start a visit |
 | UTM source          | string   | UTM source (specify via `ref=` or `utm_source` in your URL) |
 | UTM medium          | string   | UTM medium (specify via `utm_medium` in your URL) |
 | UTM campaign        | string   | UTM campaign (specify via `utm_campaign` in your URL) |
 | UTM content         | string   | UTM content (specify via `utm_content` in your URL) |
 | UTM term            | string   | UTM term (specify via `utm_term` in your URL) |
-| Scrolled percentage | number   | How far did a visitor scroll on the page (in steps of 5%) |
-| Duration seconds    | number   | How many seconds did a visitor stay on this page (we stop the counter when a page is hidden) |
+| Scroll depth        | number   | How far did a visitor scroll on the page (in steps of 5%) |
+| Time on page        | number   | How many seconds did a visitor stay on this page (we stop the counter when a page is hidden) |
 | Screen width        | number   | Screen width in pixels |
 | Screen height       | number   | Screen height in pixels |
 | Country code        | string   | 2 letter country code |

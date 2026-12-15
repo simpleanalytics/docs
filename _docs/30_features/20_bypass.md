@@ -1,13 +1,15 @@
 ---
-title: Bypass ad-blockers
+title: Custom domain
 category: features
-permalink: /bypass-ad-blockers
+permalink: /custom-domain
+redirect_from:
+  - /bypass-ad-blockers
 last_modified_at: 2026-10-17
 ---
 
-Simple Analytics never collects any personally identifiable information. Ad-blockers see us as just another analytics company and some of them block our domain as a result. To prevent your stats from being blocked, we allow you to set up a bypass. This basically hides Simple Analytics' server name from the browser by redirecting a subdomain to our domain.
+Simple Analytics never collects any personally identifiable information. Ad-blockers see us as just another analytics company and some of them block our domain as a result. To prevent your stats from being blocked, you can set up a custom domain. This basically hides Simple Analytics' server name from the browser by redirecting a subdomain to our domain.
 
-We created a video showing how to bypass adblockers in Simple Analytics. [Here you go](https://www.youtube.com/watch?v=C8pVceioNi0).
+We created a video showing how to set up a custom domain in Simple Analytics. [Here you go](https://www.youtube.com/watch?v=C8pVceioNi0).
 
 ## Proxy
 
@@ -15,7 +17,7 @@ We cannot stress this enough, if you want the best ad-blocker bypass, set up [ou
 
 ## Setup a custom subdomain
 
-> You need a plan that includes the ad-blocker bypass. See our [pricing page](https://www.simpleanalytics.com/pricing).
+> You need a plan that includes a custom domain. See our [pricing page](https://www.simpleanalytics.com/pricing).
 
 You only need access to your DNS to set this up. Add a CNAME record to your DNS pointing to `simpleanalyticsexternal.com` and fill in your full domain in [your website settings](https://simpleanalytics.com/select-website/settings#bypass-ad-blockers). We advise to choose a domain like `api.example.com` instead of `track.example.com` _(tracking, analytics, collect, and similar keywords are usually blocked)_.
 

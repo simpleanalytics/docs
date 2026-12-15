@@ -19,7 +19,7 @@ To collect pageviews with our pixel you can add parameters to the URL of the ima
 />
 ```
 
-In the example above we send a time zone and unique boolean with the pixel.
+In the example above we send a time zone and whether the pageview starts a visit (`unique`) with the pixel.
 
 By default it will take the referrer of the pixel. This is the URL for the page the pixel is displayed on. It is **not** the referrer of the page, that is inaccessible from the pixel.
 
@@ -41,7 +41,7 @@ These are the values we can't get with the pixel alone:
 
 - timezone ([a valid JS time zone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones))
 - referrer (the [document.referrer](https://developer.mozilla.org/en-US/docs/Web/API/Document/referrer) of the page)
-- unique (if a visit is unique; true or false)
+- unique (if the pageview starts a visit; true or false)
 - collect-dnt (boolean to tell if it should collect [DNT visits](/dnt#enable-collecting-dnt-visits-for-noscriptgif-pixel))
 
 > \* We advise to always include the `hostname` and `path` parameters if possible. Sometimes the browser does not send a referrer with the image and then we can't store a pageview.

@@ -94,10 +94,10 @@ You find the settings of the plugin in your WordPress admin under **Settings** >
 
 **Advanced**
 
-- **Custom Domain**: the domain you set up to [bypass ad-blockers](/bypass-ad-blockers), for example `api.example.com`. Leave it empty to use our default domain.
+- **Custom Domain**: the [custom domain](/custom-domain) you set up, for example `api.example.com`. Leave it empty to use our default domain.
 - **Collect Do Not Track**: also collect visitors that have [Do Not Track](/dnt) enabled.
 - **Hash mode**: turn this on if your website uses [hash navigation](/hash-mode). Most WordPress websites don't.
-- **Manually collect page views**: turns off automatic pageviews, so you can [send them yourself](/trigger-custom-page-views#use-custom-collection-anyway) with `sa_pageview`.
+- **Manually collect page views**: turns off automatic pageviews, so you can [send them yourself](/trigger-custom-pageviews#use-custom-collection-anyway) with `sa_pageview`.
 - **Support no JavaScript mode**: adds our [`noscript` tag](/script#non-javascript-environments) to collect visitors without JavaScript.
 - **Onload Callback**: JavaScript to run when our script has loaded, for example `sa_event("my_event")`. Only users who are allowed to save unfiltered HTML can save this setting. On multisite, those are super admins. If you change the security keys (salts) of your WordPress site, save the callback again.
 - **Overwrite domain name**: the domain that is sent to Simple Analytics, useful for [multi-domain setups](/overwrite-domain-name).

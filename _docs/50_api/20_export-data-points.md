@@ -33,8 +33,8 @@ When using the API, it's recommended [to generate the export URL](/api/helpers#g
 | path                | string  | The path of the pageview                                                                                                                                   |
 | query               | string  | The query parameters of the URL                                                                                                                            |
 | path_and_query      | string  | The path followed by the query parameters                                                                                                                  |
-| is_unique           | boolean | Is this pageview unique                                                                                                                                    |
-| is_robot            | boolean | Is pageview visited by a robot or crawler                                                                                                                  |
+| is_unique           | boolean | Is this pageview an entrance (does it start a visit)                                                                                                       |
+| is_robot            | boolean | Is the pageview from a bot                                                                                                                                 |
 | document_referrer   | string  | The [JavaScript `document.referrer`](https://developer.mozilla.org/en-US/docs/Web/API/Document/referrer) of the page                                       |
 | referrer_hostname   | string  | The hostname of the referrer (normalized)                                                                                                                  |
 | referrer_path       | string  | The path of the referrer                                                                                                                                   |
@@ -105,7 +105,7 @@ In short: apply an `Api-Key`-header where the key starts with `sa_api_key_...`. 
 | `fields`   | A comma separated list of [fields](#selecting-fields) to export. Always specify it: without it, you get a legacy set of fields, and `type=all` returns an error                                                                                                    |
 | `type`     | `pageviews` (default), `events`, or `all` for pageviews and events                                                                                                 |
 | `format`   | `csv` (default), `csv-excel`, `tsv`, `json`, `ndjson`, `parquet`, or `avro` (see [formats](#formats))                                                              |
-| `robots`   | Set to `true` to include data points from robots (defaults to `false`)                                                                                             |
+| `robots`   | Set to `true` to include data points from bots (defaults to `false`)                                                                                               |
 | `version`  | The version of the API (the latest version is `{{ site.api_version }}`). Without a version, the deprecated fields are available                                    |
 
 ### Formats
@@ -177,7 +177,7 @@ Because metadata fields are defined by the user, we don't know the fields upfron
 
 Fields in the API and exporter have a type appended to them. You can see fields like `metadata.fieldname_text`, `metadata.fieldname_date`, `metadata.fieldname_bool`, or `metadata.fieldname_int` (where fieldname is a user-defined name). Some metadata fields can have both, for example, `metadata.projectID_text` and `metadata.projectID_int`. If a text looks like a number, we convert it to an integer and we keep the text version.
 
-When you see something prefixed with `metadata.sa_urlparam_`, it's a parameter from the [allowed URL parameters feature](/allow-params).
+When you see something prefixed with `metadata.sa_urlparam_`, it's a parameter from the [allowed query parameters feature](/allow-params).
 
 ## Event counts
 

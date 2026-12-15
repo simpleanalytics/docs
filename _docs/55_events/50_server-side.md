@@ -15,9 +15,9 @@ Developers can submit data to `https://queue.simpleanalyticscdn.com/events` usin
 
 ### User agent guidelines
 
-To prevent misidentification as a robot, avoid using default user agents from request libraries. We mark a data point as a robot when its user agent contains `bot`, `spider`, `crawl`, or `agent` (so a placeholder like `User Agent` is marked as a robot too), or matches a list of known tools like `python-requests/...`, `curl/...`, `node-fetch/...`, or `axios/...`. Instead, use the real user agent of the user, or use a custom user agent format, such as `ServerSide/1.0 (+https://www.yourwebsite.com/)`.
+To prevent misidentification as a bot, avoid using default user agents from request libraries. We mark a data point as a bot when its user agent contains `bot`, `spider`, `crawl`, or `agent` (so a placeholder like `User Agent` is marked as a bot too), or matches a list of known tools like `python-requests/...`, `curl/...`, `node-fetch/...`, or `axios/...`. Instead, use the real user agent of the user, or use a custom user agent format, such as `ServerSide/1.0 (+https://www.yourwebsite.com/)`.
 
-If you send screen and viewport sizes, don't send the same size for both on a landscape screen. We mark those data points as robots as well.
+If you send screen and viewport sizes, don't send the same size for both on a landscape screen. We mark those data points as bots as well.
 
 ### Event data structure
 
@@ -115,6 +115,6 @@ Expand your data submission with additional fields:
 }
 ```
 
-- `unique` defaults to `true` when you don't send it. Read more about [unique visits](/explained/unique-visits).
+- `unique` defaults to `true` when you don't send it. Read more about [how we count visits](/explained/visits-and-entrances).
 - `timestamp` is optional and defaults to the time we receive the request. It must be an ISO 8601 date in UTC, like `2026-10-17T12:00:00.000Z` or `2026-10-17T12:00:00Z`.
 - We derive the country from `timezone`.

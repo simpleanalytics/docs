@@ -33,4 +33,4 @@ This will only allow for the following UTMs to be used:
 
 The parameters `source`, `ref`, and more will not be collected.
 
-Want to collect more URL parameters? [Learn how to allow more parameters](/allow-params).
+Want to collect more query parameters? [Learn how to allow more parameters](/allow-params).

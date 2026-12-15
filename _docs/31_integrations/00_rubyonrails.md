@@ -63,17 +63,17 @@ SimpleAnalyticsRails.configure do |configuration|
   # Default is "sa_event"
   configuration.sa_global = "sa_event"
   # ==> Trigger custom page views
-  # https://docs.simpleanalytics.com/trigger-custom-page-views#use-custom-collection-anyway
+  # https://docs.simpleanalytics.com/trigger-custom-pageviews#use-custom-collection-anyway
   #
   # Default is true
   configuration.auto_collect = true
   # ==> Onload Callback
-  # https://docs.simpleanalytics.com/trigger-custom-page-views#use-custom-collection-anyway
+  # https://docs.simpleanalytics.com/trigger-custom-pageviews#use-custom-collection-anyway
   #
   # Default is ""
   configuration.onload_callback = "onloadCallback()"
   # ==> Custom Domain
-  # https://docs.simpleanalytics.com/bypass-ad-blockers
+  # https://docs.simpleanalytics.com/custom-domain
   #
   # Default is ""
   configuration.custom_domain = "custom.domain.com"

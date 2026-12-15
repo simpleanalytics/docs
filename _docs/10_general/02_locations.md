@@ -30,7 +30,7 @@ We use a CDN for most of our customers. The CDN is called Bunny CDN and is part 
 
 ## Data Retention
 
-How long we keep your data depends on your plan. On the Free plan, your dashboard shows the last 30 days, and we automatically delete older data. See [our pricing](https://www.simpleanalytics.com/pricing) for the data history of each plan. We won't store your data longer than necessary. Once you delete your account, you can export your data and [delete the data from our servers](https://docs.simpleanalytics.com/delete-account). The websites and data of teams that are deleted with your account are deleted immediately (but will only be permanently deleted after 90 days).
+How long we keep your data depends on your plan. On the Free plan, your dashboard shows the last 30 days, and we automatically delete older data. See [our pricing](https://www.simpleanalytics.com/pricing) for the data retention of each plan. We won't store your data longer than necessary. Once you delete your account, you can export your data and [delete the data from our servers](https://docs.simpleanalytics.com/delete-account). The websites and data of teams that are deleted with your account are deleted immediately (but will only be permanently deleted after 90 days).
 
 ## No data transfer to the US
 

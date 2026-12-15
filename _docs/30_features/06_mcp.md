@@ -91,19 +91,19 @@ Agents without MCP login get access to one team too. To use another team, approv
 
 ## What apps can do
 
-Ask in plain language, for example _"Which pages got the most visitors from Google last week?"_, _"Is the script working on example.com?"_ or _"Add an annotation for today's launch"_.
+Ask in plain language, for example _"Which pages did most traffic from Google arrive on last week?"_, _"Is the script working on example.com?"_ or _"Add an annotation for today's launch"_.
 
-- **Your stats:** visitors and pageviews over time, pages, referrers, countries, UTM codes, browsers, operating systems, devices, time on page and metadata. Apps can [filter](/filters) them like your dashboard does, with several values at once, exclusions and the filters you saved. They can split search engines into paid and organic visits, and compare everything with the period before.
-- **Events and goals:** how often events happened, and events grouped by one of their fields like in the [Events Explorer](/events-explorer), also as a CSV, Excel or Numbers file. Apps create, change and reorder [goals](/goals) and show their conversions and where visitors drop off.
-- **Latest hits and raw data:** the latest pageviews and events, including robots, to check a new setup. Raw data is available on plans with the [Export API](/api/export-data-points).
+- **Your stats:** visits and pageviews over time, pages, referrers, countries, UTM codes, browsers, operating systems, devices, time on page and metadata. Apps can [filter](/filters) them like your dashboard does, with several values at once, exclusions and the filters you saved. They can split search engines into paid and organic visits, and compare everything with the period before.
+- **Events and goals:** how often events happened, and events grouped by one of their fields like in the [Events Explorer](/events-explorer), also as a CSV, Excel or Numbers file. Apps create, change and reorder [goals](/goals) and show their results per step.
+- **Latest hits and raw data:** the latest pageviews and events, including bots, to check a new setup. Raw data is available on plans with the [Export API](/api/export-data-points).
 - **Set up websites:** add websites, change their settings, get the instructions to [install the script](/script) and [collect events](/events), and check the script on your live website.
 - **Your dashboards:** add [annotations](/annotations) and [email reports](/email-reports), create and change [custom views](/custom-views), save filters, and change how your dashboard shows stats, like rounding, the chart style and [trend lines](/trend-lines).
-- **Your account:** see who is in your team, your plan and subscription, the websites you transfer, your Google Analytics imports, the single sign-on setup, and the apps, agents and API keys with access. Apps can change settings like [excluded IP addresses](/exclude-ips) and [advanced robot blocking](/robot-blocking), and check the [Free plan badge](/free-plan-badge).
+- **Your account:** see who is in your team, your plan and subscription, the websites you transfer, your Google Analytics imports, the single sign-on setup, and the apps, agents and API keys with access. Apps can change settings like [excluded IP addresses](/exclude-ips) and [advanced bot blocking](/bot-blocking), and check the [Free plan badge](/free-plan-badge).
 - **Support:** when troubleshooting doesn't solve a problem, an app can send a request to our support from your email address. It asks you first. On the Free plan that's only for problems that look like a bug on our side.
 
 See [all tools](/tools) for everything apps can use, with their inputs. Every app you connect can use all of them, also the tools we add later, so you never have to connect again.
 
-Answers explain the data when it matters, like that visitors are [unique pageviews](/explained/unique-visits) because we don't use cookies, or that each step of a goal counts on its own.
+Answers explain the data when it matters, like that [visits](/explained/visits-and-entrances) are counted with the referrer because we don't use cookies, or that each step of a goal counts on its own.
 
 ## What you confirm yourself
 

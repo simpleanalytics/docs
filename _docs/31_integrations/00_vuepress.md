@@ -24,7 +24,7 @@ module.exports = {
 
 ## More features
 
-We have more features like a [custom domain](https://docs.simpleanalytics.com/bypass-ad-blockers) to bypass ad-blockers, [events](https://docs.simpleanalytics.com/events), and [allow the collect from DNT users](https://docs.simpleanalytics.com/dnt). Events are enabled by default.
+We have more features like a [custom domain](https://docs.simpleanalytics.com/custom-domain) to bypass ad-blockers, [events](https://docs.simpleanalytics.com/events), and [allow the collect from DNT users](https://docs.simpleanalytics.com/dnt). Events are enabled by default.
 
 ```js
 module.exports = {

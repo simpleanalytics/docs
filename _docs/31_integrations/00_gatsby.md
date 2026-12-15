@@ -48,4 +48,4 @@ It tracks pageviews with support for `pushState` navigation. It sends the data t
    ]
    ```
 
-   [Read our docs](https://docs.simpleanalytics.com/bypass-ad-blockers) on the custom domain feature.
+   [Read our docs](https://docs.simpleanalytics.com/custom-domain) on the custom domain feature.

@@ -9,7 +9,7 @@ last_modified_at: 2026-10-29
 
 Not collecting any information would be silly and unrealistic for an analytics tool. We do collect information that is necessary to show you _simple_ analytics, but unlike other analytics tools, we don't collect more than absolutely necessary. Here is a list of what we **do and don't** collect from your visitors.
 
-> [Visit our importance overview](/data-points) for a detailed list of metrics we collect
+> [Visit our importance overview](/data-points) for a detailed list of the data we collect
 
 ### Cookies
 
@@ -29,17 +29,17 @@ We drop the IP address from every single request. Period. We don't save or colle
   <p markdown="1">Update: Nov 21, 2019. Just to be completely transparent: we found IPs in our logs when requests on our server were failing. We fixed this by filtering all log messages and replacing IPs with zeros using [mmanon](https://www.rsyslog.com/doc/v8-stable/configuration/modules/mmanon.html). From now on, all IPs (like `1.1.1.1` or `2606:4700:4700::1111`) will become `0.0.0.0` or `0:0:0:0:0:0:0:0` before they enter our logs.</p>
 </blockquote>
 
-### Unique views
+### Visits and entrances {#unique-views}
 
-> We **do collect and store** whether visits are unique
+> We **do collect and store** whether a pageview starts a visit
 
 <img loading="lazy" src="https://assets.simpleanalytics.com/images/drawings/chart.png" style="float: right; margin-left: 1rem; width: 150px;">
 
-Our unique detection of visits is quite unique itself. Most services use cookies or IP addresses to see if a visitor has visited the website in the past, except we don't use cookies or IP addresses at all. In the UK, for example, websites can't use IP addresses (even hashed) without an active opt-in from each user. This is why Simple Analytics is compatible with all existing privacy laws, including GDPR. You don't need an opt-in for our service.
+Our way of counting visits is quite unique itself. Most services use cookies or IP addresses to see if a visitor has visited the website in the past, except we don't use cookies or IP addresses at all. In the UK, for example, websites can't use IP addresses (even hashed) without an active opt-in from each user. This is why Simple Analytics is compatible with all existing privacy laws, including GDPR. You don't need an opt-in for our service.
 
-We detect a unique visit based on the hostname of the _referrer_ of the page. When a user comes from one domain to another, their browser shares the previous domain with the next. If the current page's domain is the same as the one in the _referrer_, we know it's a non-unique visit.
+We detect the start of a visit based on the hostname of the _referrer_ of the page. When a user comes from one domain to another, their browser shares the previous domain with the next. If the current page's domain is the same as the one in the _referrer_, we know the pageview belongs to a visit that already started. The pageview that starts a visit is called an entrance.
 
-[Read more](/uniques) on how we register unique pageviews.
+[Read more](/explained/visits-and-entrances) on how we count visits.
 
 ### Timestamps
 
@@ -131,7 +131,7 @@ None of these IDs are linked to a person or personal data, and none are stored o
 
 > We **partially collect** and **partially store** URLs
 
-Too much information in the URL can be confusing and can make your stats messy. We only collect and store the first part of the URL. If an URL looks like this `https://example.com/index.html?search=keyword#top` we will only store `https://example.com/index.html`, also known as the protocol (`https`), hostname (`example.com`), and pathname (`/index.html`). From script version 12, we also collect the names of URL parameters that have a value, like `search`. We don't collect their values, except for [UTM codes](#utm-parameters) and [allowed parameters](/allow-params). Read more on [using URL parameters](/how-to-use-url-parameters).
+Too much information in the URL can be confusing and can make your stats messy. We only collect and store the first part of the URL. If an URL looks like this `https://example.com/index.html?search=keyword#top` we will only store `https://example.com/index.html`, also known as the protocol (`https`), hostname (`example.com`), and pathname (`/index.html`). From script version 12, we also collect the names of query parameters that have a value, like `search`. We don't collect their values, except for [UTM codes](#utm-parameters) and [allowed parameters](/allow-params). Read more on [using query parameters](/how-to-use-query-parameters).
 
 ### Referrers
 
@@ -163,7 +163,7 @@ We track these UTM codes:
 - `utm_content` (e.g.: `sidebar`)
 - `utm_term` (e.g.: `shoes`, don't use it for personal data like search terms that visitors typed themselves)
 
-Website owners can add a URL parameter to links to their website, like `ref=...`, `source=...` or `utm_source=...`. These are all saved as the `utm_source`. Read more on [using URL parameters](/how-to-use-url-parameters).
+Website owners can add a query parameter to links to their website, like `ref=...`, `source=...` or `utm_source=...`. These are all saved as the `utm_source`. Read more on [using query parameters](/how-to-use-query-parameters).
 
 <blockquote class="note">
   <p>Added: July 20, 2020. We now store all UTM-parameters and not just the <code>utm_source</code>. UTM-parameters are not privacy invasive as they are being used for groups of visitors and not for individuals.</p>
@@ -187,7 +187,7 @@ Collecting the dimensions of a user's browser window (`innerWidth` and `innerHei
 
 When a visitor is on a page we collect the amount of seconds a page is viewed. If the page is hidden, we don't count those seconds. [Read this page](/explained/time-on-page) to learn more about how we measure time on page.
 
-### Scrolled percentage
+### Scroll depth {#scrolled-percentage}
 
 > We **do collect and store** how far a visitor scrolls on the page
 
@@ -195,7 +195,7 @@ When a visitor scrolls on a page we record how far they scrolled. We do store th
 
 ### Script settings
 
-We send some script settings along with the pageview. To identify the embed script and check if the pageview comes from a robot. The script settings include things like `version: script_version_2`, `robot: true`. From script version 12, we also send the URL of the embed script without its query string.
+We send some script settings along with the pageview. To identify the embed script and check if the pageview comes from a bot. The script settings include things like `version: script_version_2`, `robot: true`. From script version 12, we also send the URL of the embed script without its query string.
 
 ### Do Not Track
 

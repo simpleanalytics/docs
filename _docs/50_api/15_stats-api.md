@@ -45,8 +45,8 @@ The complete list of all query params you can use with the latest Stats API.
 - `interval` for histogram field: `hour`, `day`, `week`, `month`, or `year` (`hour` added in version 6)
 - `fields` a comma separated list of fields you want to get returned:
   - `pageviews` the total amount of pageviews in the specified period
-  - `visitors` the total amount of visitors (unique pageviews) in the specified period
-  - `histogram` an array with pageviews and visitors per day (or per `interval`)
+  - `visitors` the number of visits in the specified period
+  - `histogram` an array with pageviews and visits per day (or per `interval`)
   - `pages` a list of the most visited pages (to filter by pages, see [the filters](#get-data-for-specific-pages))
   - `countries` a list of country codes
   - `referrers` a list of referrers (normalized)

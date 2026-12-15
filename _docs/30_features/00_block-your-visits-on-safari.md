@@ -14,7 +14,7 @@ To install this extension and use it for Simple Analytics, you can follow the st
 
 You will need the script URL at some point: `https://scripts.simpleanalyticscdn.com`.
 
-> Do you have a [custom domain](/bypass-ad-blockers)? Make sure to add that to about:blank. For example: `https://simple.yourdomain.com`.
+> Do you have a [custom domain](/custom-domain)? Make sure to add that to about:blank. For example: `https://simple.yourdomain.com`.
 
 {%
   include video.html
