@@ -64,7 +64,7 @@ For example, you can collect visits from browsers with Do Not Track enabled, ign
 | `ignoreMetrics`   | `data-ignore-metrics`    | [Ignore metrics](/ignore-metrics) such as `referrer`, `utm`, `country`, `session`, `timeonpage`, `scrolled`, `useragent`, `screensize`, `viewportsize`, or `language`. |
 | `ignorePages`     | `data-ignore-pages`      | [Ignore pages](/ignore-pages), including wildcard paths like `/account/*`.                                                                                             |
 | `allowParams`     | `data-allow-params`      | [Allow extra query parameters](/allow-params) to be collected.                                                                                                         |
-| `nonUniqueParams` | `data-non-unique-params` | Has no effect, because the script doesn't support this setting. To stop specific referrers from starting a new visit, add [our script](/script) with [`data-non-unique-hostnames`](/non-unique-hostnames) instead. |
+| `nonUniqueParams` | `data-non-unique-params` | Has no effect, because the script doesn't support this setting. To stop specific referrers from starting a new visit, add [our script](/script) with [`data-non-unique-hostnames`](/unwanted-referrers) instead. |
 | `strictUtm`       | `data-strict-utm`        | Only collect query parameters with the `utm_` prefix. See [strict UTMs](/strict-utms).                                                                                 |
 
 Note: `trackPageview` requires `<SimpleAnalytics />` to be present in your app.
