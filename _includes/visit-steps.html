@@ -1,9 +1,10 @@
 {%- comment -%}
   A visit in three steps: where it starts, the entrance and the next pageview.
   Pass from="randomwebsite.com" for a visit from a website, or nothing for a
-  direct visit.
+  direct visit. role="list" because Safari drops the list for screen readers
+  when it has no numbers.
 {%- endcomment -%}
-<ol class="visit-steps">
+<ol class="visit-steps" role="list">
   <li{% unless include.from %} class="direct"{% endunless %}>
     <div class="window">
       {%- if include.from -%}
