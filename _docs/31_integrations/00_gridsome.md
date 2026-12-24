@@ -24,7 +24,7 @@ module.exports = {
 };
 ```
 
-### Custom domain
+### Custom domain {#bypass-ad-blockers}
 
 You can also optionally specify a custom domain to bypass ad blockers. Read more about this in [our documentation](https://docs.simpleanalytics.com/custom-domain).
 

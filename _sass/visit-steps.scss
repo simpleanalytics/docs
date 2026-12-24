@@ -1,0 +1,128 @@
+// The drawing of _includes/visit-steps.html: browser windows next to each
+// other, or below each other on small screens
+.visit-steps {
+  --step-border: #b8c4c6;
+  --step-bar: #f2f4f4;
+  --step-body: #fff;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 1.5rem;
+  margin: 2rem 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    // The referrer, the window and the reason of each step line up
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 3;
+    margin: 0;
+  }
+  p {
+    margin: 0;
+    line-height: 1.5;
+    text-wrap-style: pretty;
+  }
+  .window {
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    min-height: 9rem;
+    overflow: hidden;
+    border: 1px solid var(--step-border);
+    border-radius: 6px;
+    background: var(--step-body);
+  }
+  .address {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--step-border);
+    background: var(--step-bar);
+    color: var(--color-heading);
+    overflow-wrap: anywhere;
+  }
+  .verdict {
+    margin: auto;
+    padding: 1rem;
+    color: var(--color-heading);
+    font-weight: bold;
+  }
+  .referrer {
+    grid-row: 1;
+    align-self: end;
+    padding-bottom: 0.5rem;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+
+    &::before {
+      content: "→ " / "";
+    }
+  }
+  .reason {
+    grid-row: 3;
+    padding-top: 0.5rem;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+  }
+  .direct .window {
+    justify-content: center;
+    padding: 1rem;
+    border-style: dashed;
+    background: none;
+    text-align: center;
+
+    p {
+      color: var(--color-muted);
+      text-wrap-style: balance;
+    }
+  }
+  .entrance {
+    --step-border: #7fb89b;
+    --step-bar: #e0f3e8;
+    --step-body: #cdebdb;
+  }
+  .not-entrance {
+    --step-border: #cfa08a;
+    --step-bar: #f7e6de;
+    --step-body: #eed1c3;
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+
+    li {
+      display: block;
+    }
+    li + li {
+      margin-top: 1rem;
+    }
+    .window {
+      min-height: 0;
+    }
+    .address:last-child {
+      border-bottom: 0;
+    }
+    .referrer::before {
+      content: "↓ " / "";
+    }
+  }
+}
+
+@media screen {
+  html.dark .visit-steps {
+    --step-border: #55696c;
+    --step-bar: #2a373a;
+    --step-body: #232e2f;
+
+    .entrance {
+      --step-border: #4f8a6b;
+      --step-bar: #2b4a3b;
+      --step-body: #24402f;
+    }
+    .not-entrance {
+      --step-border: #96705d;
+      --step-bar: #533a2e;
+      --step-body: #453026;
+    }
+  }
+}
