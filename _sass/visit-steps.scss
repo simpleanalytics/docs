@@ -1,128 +1,143 @@
-// The drawing of _includes/visit-steps.html: browser windows next to each
-// other, or below each other on small screens
+// The drawing of _includes/visit-steps.html: a timeline from top to bottom.
+// The panel is the visit, the filled dot is the entrance.
 .visit-steps {
-  --step-border: #b8c4c6;
-  --step-bar: #f2f4f4;
-  --step-body: #fff;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0 1.5rem;
+  --pad: 1rem; // Padding of the panel
+  --rail: 2rem; // Width of the column with the line and the dots
+  --row: 2.25rem; // Height of an address
+  --dot: 0.875rem;
+  --line: color-mix(in srgb, var(--color-heading) 35%, transparent);
   margin: 2rem 0;
-  padding: 0;
-  list-style: none;
 
+  &,
+  ol {
+    padding: 0;
+    list-style: none;
+  }
   li {
-    // The referrer, the window and the reason of each step line up
-    display: grid;
-    grid-template-rows: subgrid;
-    grid-row: span 3;
     margin: 0;
   }
   p {
     margin: 0;
     line-height: 1.5;
-    text-wrap-style: pretty;
   }
-  .window {
-    grid-row: 2;
+
+  // A step is where the visit comes from or a pageview. ::before draws its
+  // part of the line, ::after its dot.
+  .from,
+  .visit li {
+    position: relative;
     display: flex;
-    flex-direction: column;
-    min-height: 9rem;
-    overflow: hidden;
-    border: 1px solid var(--step-border);
-    border-radius: 6px;
-    background: var(--step-body);
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    padding: 0.5rem 0 0.5rem var(--rail);
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      box-sizing: border-box;
+    }
+    &::before {
+      inset: 0 auto 0 calc(var(--dot) / 2 - 1px);
+      border-left: 2px solid var(--color-link);
+    }
+    &::after {
+      top: calc(0.5rem + (var(--row) - var(--dot)) / 2);
+      left: 0;
+      width: var(--dot);
+      height: var(--dot);
+      border: 2px solid var(--color-link);
+      border-radius: 50%;
+      background: var(--color-surface);
+    }
   }
-  .address {
-    padding: 0.5rem 0.75rem;
-    border-bottom: 1px solid var(--step-border);
-    background: var(--step-bar);
-    color: var(--color-heading);
-    overflow-wrap: anywhere;
+
+  // Before the visit the line is dashed. It runs over the panel, past its
+  // label, down to the dot of the entrance.
+  .from {
+    margin-left: var(--pad);
+    color: var(--color-muted);
+
+    &::before {
+      z-index: 1;
+      top: calc(0.5rem + (var(--row) + var(--dot)) / 2);
+      bottom: calc(
+        -1 * (var(--pad) + 1.5em + 0.5rem + (var(--row) - var(--dot)) / 2)
+      );
+      border-left-style: dashed;
+      border-left-color: var(--line);
+    }
+    &::after {
+      border-color: var(--line);
+      background: var(--color-background);
+    }
+    p:not(.address) {
+      padding: calc((var(--row) - 1.5em) / 2) 0;
+    }
   }
-  .verdict {
-    margin: auto;
-    padding: 1rem;
+
+  .visit {
+    padding: var(--pad);
+    border-radius: 10px;
+    background: var(--color-surface);
+
+    // The line starts at the dot of the entrance and ends at the last dot
+    .entrance::before {
+      top: calc(0.5rem + var(--row) / 2);
+    }
+    .entrance::after {
+      background: var(--color-link);
+    }
+    li:last-child {
+      padding-bottom: 0;
+    }
+    li:last-child::before {
+      bottom: auto;
+      height: calc(0.5rem + var(--row) / 2);
+    }
+  }
+  .label {
+    padding-left: var(--rail);
     color: var(--color-heading);
     font-weight: bold;
   }
-  .referrer {
-    grid-row: 1;
-    align-self: end;
-    padding-bottom: 0.5rem;
-    color: var(--color-muted);
-    font-size: 0.875rem;
+
+  .address {
+    min-width: 0;
+    padding: 0 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--color-background);
+    line-height: calc(var(--row) - 2px);
     overflow-wrap: anywhere;
 
-    &::before {
-      content: "→ " / "";
+    code {
+      padding: 0;
+      background: none;
     }
   }
-  .reason {
-    grid-row: 3;
-    padding-top: 0.5rem;
-    color: var(--color-muted);
+  .verdict {
+    color: var(--color-heading);
     font-size: 0.875rem;
   }
-  .direct .window {
-    justify-content: center;
-    padding: 1rem;
-    border-style: dashed;
-    background: none;
-    text-align: center;
-
-    p {
-      color: var(--color-muted);
-      text-wrap-style: balance;
-    }
+  .entrance .verdict {
+    padding: 0 0.75rem;
+    border-radius: 999px;
+    background: var(--color-link);
+    color: var(--color-background);
+    font-weight: bold;
+    line-height: 1.75rem;
   }
-  .entrance {
-    --step-border: #7fb89b;
-    --step-bar: #e0f3e8;
-    --step-body: #cdebdb;
-  }
-  .not-entrance {
-    --step-border: #cfa08a;
-    --step-bar: #f7e6de;
-    --step-body: #eed1c3;
-  }
+  .referrer {
+    flex-basis: 100%;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    text-wrap-style: balance;
 
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-
-    li {
-      display: block;
-    }
-    li + li {
-      margin-top: 1rem;
-    }
-    .window {
-      min-height: 0;
-    }
-    .address:last-child {
-      border-bottom: 0;
-    }
-    .referrer::before {
-      content: "↓ " / "";
-    }
-  }
-}
-
-@media screen {
-  html.dark .visit-steps {
-    --step-border: #55696c;
-    --step-bar: #2a373a;
-    --step-body: #232e2f;
-
-    .entrance {
-      --step-border: #4f8a6b;
-      --step-bar: #2b4a3b;
-      --step-body: #24402f;
-    }
-    .not-entrance {
-      --step-border: #96705d;
-      --step-bar: #533a2e;
-      --step-body: #453026;
+    b {
+      color: var(--color-heading);
+      font-weight: 500;
     }
   }
 }
