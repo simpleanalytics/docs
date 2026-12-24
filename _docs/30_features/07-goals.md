@@ -57,14 +57,14 @@ Go to [your dashboard](https://simpleanalytics.com/select-website), click on **G
 | Time on page        | number   | How many seconds did a visitor stay on this page (we stop the counter when a page is hidden) |
 | Screen width        | number   | Screen width in pixels |
 | Screen height       | number   | Screen height in pixels |
-| Country code        | string   | 2 letter country code |
-| Browser name        | string   | Browser name |
+| Country             | string   | 2 letter country code |
+| Browser             | string   | Name of the browser |
 | Browser version     | string   | Browser version (do note this is a string) |
-| OS name             | string   | OS name |
+| OS                  | string   | Name of the operating system |
 | OS version          | string   | OS version (do note this is a string) |
 | Device type         | string   | Either desktop, mobile, tablet, or tv |
-| Lang region         | string   | The region part of [navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language) |
-| Lang language       | string   | The language part of [navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language) |
+| Language region     | string   | The region part of [navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language) |
+| Language            | string   | The language part of [navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language) |
 | Referrer hostname   | string   | The hostname of the referring page/website |
 | Referrer path       | string   | The path of the referring page/website |
 

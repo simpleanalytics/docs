@@ -1,0 +1,32 @@
+{%- comment -%}
+  A visit in three steps: where it starts, the entrance and the next pageview.
+  Pass from="randomwebsite.com" for a visit from a website, or nothing for a
+  direct visit.
+{%- endcomment -%}
+<ol class="visit-steps">
+  <li{% unless include.from %} class="direct"{% endunless %}>
+    <div class="window">
+      {%- if include.from -%}
+      <p class="address" translate="no">{{ include.from }}</p>
+      {%- else -%}
+      <p>Typed address, or a link that sends no referrer</p>
+      {%- endif -%}
+    </div>
+  </li>
+  <li class="entrance">
+    <p class="referrer">Referrer: {% if include.from %}<span translate="no">{{ include.from }}</span>{% else %}none{% endif %}</p>
+    <div class="window">
+      <p class="address" translate="no">yourwebsite.com</p>
+      <p class="verdict">Entrance</p>
+    </div>
+    <p class="reason">{% if include.from %}The referrer is another website{% else %}There is no referrer{% endif %}, so this pageview starts a visit.</p>
+  </li>
+  <li class="not-entrance">
+    <p class="referrer">Referrer: <span translate="no">yourwebsite.com</span></p>
+    <div class="window">
+      <p class="address" translate="no">yourwebsite.com/page</p>
+      <p class="verdict">Not an entrance</p>
+    </div>
+    <p class="reason">The referrer is your own website, so this pageview belongs to the same visit.</p>
+  </li>
+</ol>

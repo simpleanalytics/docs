@@ -46,13 +46,13 @@ For example, if someone visits `randomwebsite.com` and clicks a link to `yourweb
 
 If that same person then clicks a link to `yourwebsite.com/page`, the referrer is now `yourwebsite.com` (which matches), so this second pageview belongs to the same visit and is not an entrance.
 
-![](/images/referrer-visit.jpg)
+{% include visit-steps.html from="randomwebsite.com" %}
 
 The same logic applies to direct visits. When someone types `yourwebsite.com` directly into their browser or clicks a link that doesn't send a referrer, there's no referrer available, so this pageview is an entrance and starts a visit.
 
 If they then navigate to `yourwebsite.com/page`, the referrer is now `yourwebsite.com`, so this second pageview is not an entrance.
 
-![](/images/direct-visit.jpg)
+{% include visit-steps.html %}
 
 If your website uses a Cloudflare challenge (such as "I'm Under Attack" mode), visitors arrive from the challenge page on your own domain. From script version 12, we count that first pageview as an entrance and send it without a referrer, because the challenge replaced the original one.
 
