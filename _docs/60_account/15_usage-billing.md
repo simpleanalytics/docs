@@ -5,7 +5,7 @@ permalink: /usage-billing
 last_modified_at: 2026-12-31
 ---
 
-The price of a paid plan depends on your pageviews and events. We use your average over the last three months, so a single busy month raises your bill less than it raises your traffic. See our [pricing page](https://www.simpleanalytics.com/pricing) for the price at each number of pageviews and events.
+The price of a paid plan depends on your pageviews and events. We use your average over the last three months, so a single busy month counts for about a third. See our [pricing page](https://www.simpleanalytics.com/pricing) for the price at each number of pageviews and events.
 
 ## Your average usage
 
@@ -26,7 +26,9 @@ You can see your current average under Usage in your [account settings](https://
 
 ## Monthly plans
 
-Your price follows your average, up and down. We calculate it before each invoice, and you never pay extra for traffic between two invoices. When your average drops, your next invoice goes down automatically.
+Each price covers a range of pageviews and events. When your average moves to a higher or lower range, your next invoice changes automatically. Within a range, your price stays the same.
+
+We calculate your price before each invoice, and you never pay extra for traffic between two invoices.
 
 ## Yearly plans
 
