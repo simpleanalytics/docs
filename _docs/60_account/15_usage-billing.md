@@ -5,7 +5,7 @@ permalink: /usage-billing
 last_modified_at: 2026-12-31
 ---
 
-The price of a paid plan depends on your pageviews and events. We use your average over the last three months, so a single busy month counts for about a third. See our [pricing page](https://www.simpleanalytics.com/pricing) for the price at each number of pageviews and events.
+The price of a paid plan depends on your pageviews and events. We use your average over the last three months, so a single busy month counts for about a third. See our [pricing page](https://www.simpleanalytics.com/pricing) for the price at each number of pageviews and events. If your plan isn't on that page, [your plan page](https://dashboard.simpleanalytics.com/settings/plans) shows your price and how much it goes up when your traffic grows.
 
 ## Your average usage
 
