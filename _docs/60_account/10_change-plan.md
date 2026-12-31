@@ -2,13 +2,13 @@
 title: Change my plan
 category: account
 permalink: /change-plan
-last_modified_at: 2026-10-17
+last_modified_at: 2026-12-31
 sitemap: false
 ---
 
 You can change your plan yourself on [your plan page](https://dashboard.simpleanalytics.com/settings/plans). Select the plan you want and follow the steps.
 
-See our [pricing page](https://www.simpleanalytics.com/pricing) for the plans and what they include.
+See our [pricing page](https://www.simpleanalytics.com/pricing) for the plans and what they include. Read how [your traffic changes your bill](/usage-billing).
 
 If the new plan has lower limits or fewer features than you use now, the plan page shows what we will delete (for example users, websites, custom views, or goals) before you confirm.
 
